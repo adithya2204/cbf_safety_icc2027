@@ -1,0 +1,13 @@
+# bench_monitor on the robot's Raspberry Pi during E1 (V35 runs here, as the paper states).
+label: pi
+sample_period: 1.0
+topics:
+  - {name: /cbf_map_markers, keep_last: true}   # V35's whole map, re-sent each time a trace closes
+  - {name: /cmd_vel}                            # its rate = the tracer's real control rate
+  - {name: /scan}
+processes:
+  - {label: tracer_v35, match: [v35_smart_tracer]}
+  - {label: tb3_bringup, match: [turtlebot3_ros, robot_state_publisher]}
+  - {label: lidar_driver, match: [hlds_laser, ld08_driver, ldlidar]}
+  - {label: bag_record, match: ['bag record']}
+net_interfaces: [wlan0]

@@ -1,0 +1,7 @@
+# keep logs, maps and analysis; keep bags and videos out of git (too large)
+bag/
+*.db3
+*.mcap
+*.mp4
+*.mkv
+*.mov

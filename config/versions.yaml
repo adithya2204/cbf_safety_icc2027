@@ -1,0 +1,14 @@
+# Which code produced which result in the ICC 2027 paper (paper ID ICC27_0189).
+# get_tracer.sh extracts exactly these files from git history; nothing is edited.
+V35:
+  result: "hardware, Sec. VIII-C and Fig. 3 (reactive tracing, raw boundary points; 1160 points, ~20 KB)"
+  commit: 460edeefba1afcdba5b0ba3920fdce84dba563f0   # branch archive/early-cbf-nodes, 13 Apr 2026
+  file: cbf_safety/lidar_cbf_smart_tracer.py           # prints "CBF SMART TRACER (V35 - ODOM-SNAPPING)"
+  prompts: [explore safe distance, gamma, front look-ahead, tracing standoff, frontier y/n]
+  map_output: "none saved; the map exists only as /cbf_map_markers (published when a trace closes)"
+V58:
+  result: "simulation, Sec. VIII-D and Figs. 4-5 (primitive fitting; 9 primitives + 19-vertex polyline, 8.3 KB)"
+  commit: f3485925042ffb4b0ddd692e7621ecc78d6023c2   # main, 28 Nov 2026 (V57 + hardware fixes)
+  file: cbf_safety/lidar_cbf_smart_tracer.py
+  prompts: [explore safe distance, gamma, front look-ahead, tracing standoff, min orbit deg, frontier y/n]
+  map_output: "~/cbf_map_FINAL_<unix time>.json on STABLE_COMPLETE, also published once on /cbf_contour_map"

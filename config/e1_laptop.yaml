@@ -1,0 +1,27 @@
+# bench_monitor on the laptop during E1 (SLAM and RViz run here).
+label: laptop
+sample_period: 1.0
+topics:
+  - {name: /map, keep_last: true}               # SLAM grid; re-published whole every period
+  - {name: /map_updates}                        # slam_toolbox only (partial updates)
+  - {name: /submap_list}                        # Cartographer only
+  - {name: /cbf_map_markers, keep_last: true}   # copy, in case the Pi monitor fails
+  - {name: /scan}
+processes:
+  - {label: slam, match: [cartographer_node, occupancy_grid_node, slam_toolbox_node]}
+  - {label: rviz, match: [rviz2]}
+net_interfaces: [wlp2s0]       # your Wi-Fi interface: check with `ip link`
+tf: {pairs: [[map, odom]], period: 0.5}
+twist_values: [/cmd_vel_raw, /cmd_vel]   # teleop runs (E0): nominal vs filtered command
+barrier:
+  # Distance from the look-ahead points to the scan (paper eq. 3). V35 and V58 treat the scan
+  # origin as the robot centre (no LiDAR offset), so 'front'/'rear' reproduce what the node
+  # itself computed; 'front_true'/'rear_true' use the LiDAR's real position.
+  enabled: true
+  scan_topic: /scan
+  laser_x: 0.0
+  points:
+    - {name: front, L: 0.15, sector: front}
+    - {name: rear, L: -0.10, sector: rear}
+    - {name: front_true, L: 0.15, sector: front, laser_x: -0.045}
+    - {name: rear_true, L: -0.10, sector: rear, laser_x: -0.045}

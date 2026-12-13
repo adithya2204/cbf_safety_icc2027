@@ -1,0 +1,10 @@
+# bench_monitor on the Pi while the recorded bag is replayed into SLAM (no robot motion):
+# gives SLAM's CPU / memory on the same computer the tracer ran on.
+# Start it with: --ros-args -p use_sim_time:=true
+label: pi_slam_replay
+sample_period: 1.0
+topics:
+  - {name: /map, keep_last: true}
+processes:
+  - {label: slam, match: [cartographer_node, occupancy_grid_node, slam_toolbox_node]}
+  - {label: bag_play, match: ['bag play']}

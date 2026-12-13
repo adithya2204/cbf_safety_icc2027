@@ -1,0 +1,29 @@
+# analyze_run.py settings for E1 (hardware, V35 + SLAM). Relative paths: this folder.
+tracer:
+  name: V35
+  json_glob: 'cbf_map_FINAL_*.json'          # V35 saves none; kept for completeness
+  markers_glob: last_cbf_map_markers.json
+  marker_map: {contour_ns: contours, centroid_ns: centroids, centroid_id_offset: -1000}
+slam:
+  name: Cartographer                         # set to slam_toolbox if you use that
+  grid_glob: last_map.yaml
+  state_globs: ['*.pbstream', '*.posegraph', '*.data']
+  tf_pair: [map, odom]
+grid_resolutions: [0.05, 0.01]               # equivalent grids over the tracer map's box (paper eq. 20)
+bytes_per_cell: 1
+map_topics:
+  slam: [/map, /map_updates, /submap_list]
+  tracer: [/cbf_map_markers]
+  sensor: [/scan]
+process_roles: {tracer: [tracer_v35], slam: [slam]}
+barrier: {d_safe: 0.20}
+intervention:                                # teleop runs (E0) only; skipped when no /cmd_vel_raw
+  safe_topic: /cmd_vel
+  nominal_topic: /cmd_vel_raw
+  eps_v: 0.01                                # m/s: a smaller change does not count
+  eps_w: 0.05                                # rad/s
+  min_nominal_v: 0.01                        # count only cycles where the operator asked to move
+  min_nominal_w: 0.05
+truth: truth_test_room.yaml
+accuracy: {match_radius: 0.30, grid_window_margin: 0.10}
+swarm: {robots: [1, 2, 4, 8, 16]}

@@ -1,0 +1,18 @@
+# TurtleBot3 world, 9 pillars. NOT YET CHECKED against the model file: regenerate with
+#   python3 icc2027/tools/gazebo_truth.py <turtlebot3_world/model.sdf> --start -2.0 -0.5 0 \
+#       --kinds circle -o icc2027/config/truth_tb3_world.yaml
+# start_pose = spawn pose of turtlebot3_world.launch.py (x_pose -2.0, y_pose -0.5).
+frame: world
+units: m
+verified: false
+start_pose: [-2.0, -0.5, 0.0]
+objects:
+  - {name: p1, kind: circle, x: -1.1, y: -1.1, r: 0.15}
+  - {name: p2, kind: circle, x: -1.1, y: 0.0, r: 0.15}
+  - {name: p3, kind: circle, x: -1.1, y: 1.1, r: 0.15}
+  - {name: p4, kind: circle, x: 0.0, y: -1.1, r: 0.15}
+  - {name: p5, kind: circle, x: 0.0, y: 0.0, r: 0.15}
+  - {name: p6, kind: circle, x: 0.0, y: 1.1, r: 0.15}
+  - {name: p7, kind: circle, x: 1.1, y: -1.1, r: 0.15}
+  - {name: p8, kind: circle, x: 1.1, y: 0.0, r: 0.15}
+  - {name: p9, kind: circle, x: 1.1, y: 1.1, r: 0.15}

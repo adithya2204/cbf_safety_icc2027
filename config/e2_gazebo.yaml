@@ -1,0 +1,30 @@
+# bench_monitor on the simulation PC during E2 (V58 + SLAM + Gazebo on one machine).
+# Start it with: --ros-args -p use_sim_time:=true   (so the real-time factor is logged)
+# CPU numbers here include Gazebo's load on the same machine: use E1 for compute claims.
+label: sim_pc
+sample_period: 1.0
+topics:
+  - {name: /map, keep_last: true}
+  - {name: /map_updates}
+  - {name: /submap_list}
+  - {name: /cbf_contour_map, keep_last: true}   # V58's final map, published once
+  - {name: /cbf_map_markers, keep_last: true}
+  - {name: /scan}
+processes:
+  - {label: tracer_v58, match: [v58_smart_tracer]}
+  - {label: slam, match: [cartographer_node, occupancy_grid_node, slam_toolbox_node]}
+  - {label: gazebo, match: [gzserver]}
+  - {label: rviz, match: [rviz2]}
+tf: {pairs: [[map, odom]], period: 0.5}
+barrier:
+  # Distance from the look-ahead points to the scan (paper eq. 3). V35 and V58 treat the scan
+  # origin as the robot centre (no LiDAR offset), so 'front'/'rear' reproduce what the node
+  # itself computed; 'front_true'/'rear_true' use the LiDAR's real position.
+  enabled: true
+  scan_topic: /scan
+  laser_x: 0.0
+  points:
+    - {name: front, L: 0.15, sector: front}
+    - {name: rear, L: -0.10, sector: rear}
+    - {name: front_true, L: 0.15, sector: front, laser_x: -0.032}
+    - {name: rear_true, L: -0.10, sector: rear, laser_x: -0.032}
