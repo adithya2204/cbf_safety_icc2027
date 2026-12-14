@@ -50,12 +50,14 @@ two runs in that room (no ground truth there).
   outline kept only 13-14 vertices and wall points lay up to 15-20 cm off it; at 0.10 m it keeps
   18-19 (worst about 10-11 cm). V56 had raised it from 0.11 m against hardware scan noise, so the
   paper's Fig. 5 (19 vertices) most likely predates V56 (hypothesis; the old files were not found).
-  A third switch, `FIX_FRAME_LOCKED`, is display only: the tracer's RViz markers are sent
-  frame_locked. Its markers are in `odom`; with Fixed Frame `map`, RViz placed each marker with
-  Cartographer's `map->odom` at arrival and kept it there. That transform jumps by several degrees
-  for a fraction of a second during fast turns (up to 17 deg in run v59_run01), and the final
-  outline, sent once at MISSION COMPLETE, froze 3.7 deg / 5 cm off the grid. The saved map was
-  not affected. With the switch the outline settles on the grid about 0.5 s after completion.
+  A third switch, `FIX_FRAME_LOCKED`, is display only. The tracer's markers are in `odom`; with
+  Fixed Frame `map`, RViz places each marker with Cartographer's `map->odom` at arrival and keeps
+  it there. That transform jumps by several degrees for a fraction of a second during fast turns
+  (up to 17 deg in v59_run01), and the final outline, sent once at MISSION COMPLETE, froze
+  3.7 deg / 5 cm off the grid. With the switch, at MISSION COMPLETE all markers are sent once more
+  frame_locked, so they settle on the grid about 0.5 s later. During the run they stay unlocked:
+  locked for the whole run (first version of the switch, v59_run02) they shook with every jump.
+  The saved map is not affected either way.
   V59 is presented as "after the paper", next to V58, never in its place.
 
 Both read their settings from start-up prompts; `scripts/run_tracer.sh` answers them with the
