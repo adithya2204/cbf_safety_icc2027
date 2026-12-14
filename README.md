@@ -45,7 +45,12 @@ two runs in that room (no ground truth there).
   (`FIX_GAP_WRAP`, `FIX_SMOOTH_ZEROS`; both False = V58). Found in E2 runs 1-2: V58's outline
   had an inward notch about 1 m deep at 0 deg from the sweep centre in every run. A gap in the
   radial sweep that crossed 0 deg was split in two and never filled, and the smoothing counted
-  empty bins as radius 0. V59 is presented as "after the paper", next to V58, never in its place.
+  empty bins as radius 0. V59 also lowers the outline RDP tolerance from 0.15 m to 0.10 m (ROS
+  parameter `rdp_epsilon`; `run_tracer.sh ... --rdp 0.07` to try another value). At 0.15 m the
+  outline kept only 13-14 vertices and wall points lay up to 15-20 cm off it; at 0.10 m it keeps
+  18-19 (worst about 10-11 cm). V56 had raised it from 0.11 m against hardware scan noise, so the
+  paper's Fig. 5 (19 vertices) most likely predates V56 (hypothesis; the old files were not found).
+  V59 is presented as "after the paper", next to V58, never in its place.
 
 Both read their settings from start-up prompts; `scripts/run_tracer.sh` answers them with the
 paper's values (safe distance 0.20 m, gamma 1.0, front look-ahead 0.15 m, standoff 0.20 m,

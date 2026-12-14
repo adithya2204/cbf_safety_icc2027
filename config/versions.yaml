@@ -13,10 +13,13 @@ V58:
   prompts: [explore safe distance, gamma, front look-ahead, tracing standoff, min orbit deg, frontier y/n]
   map_output: "~/cbf_map_FINAL_<unix time>.json on STABLE_COMPLETE, also published once on /cbf_contour_map"
 V59:
-  result: "after the paper: V58 + two outline fixes (FIX_GAP_WRAP, FIX_SMOOTH_ZEROS)"
+  result: "after the paper: V58 + two outline fixes (FIX_GAP_WRAP, FIX_SMOOTH_ZEROS) + RDP tolerance 0.10 m (ROS parameter rdp_epsilon; V58 0.15)"
   commit: "origin/main (cbf_safety/lidar_cbf_smart_tracer.py after the V59 merge)"
   why: "E2 runs 1-2 (14 Dec 2026): the outline had an inward notch at 0 deg from the sweep centre,
         about 1 m off the wall. A gap crossing 0 deg was never filled and the smoothing counted
         empty bins as radius 0. Replayed on both runs' saved points: worst vertex off the wall
         98-124 cm (V58) -> 8-15 cm (V59); both switches False reproduces V58 exactly."
   prompts: [explore safe distance, gamma, front look-ahead, tracing standoff, min orbit deg, frontier y/n]
+  rdp_note: "V56 raised the outline RDP tolerance 0.11 -> 0.15 m. On E2 runs 1-2, 0.15 m gave 13-14
+             vertices with wall points up to 15-20 cm off the outline; 0.10 m gives 18-19 (the paper's
+             Fig. 5 has 19, so Fig. 5 most likely predates V56; old files not found, hypothesis)."
