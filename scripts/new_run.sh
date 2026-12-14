@@ -13,7 +13,7 @@ mkdir -p "$RUN"
 cat > "$RUN/run.yaml" <<YAML
 id: ${EXP}_${ID}
 experiment: ${EXP}
-date: $(date +%F)
+date: "$(date +%F)"
 tracer: ${TRACER}
 slam: ${SLAM}
 tracer_ran_on: pi          # pi | laptop | sim_pc

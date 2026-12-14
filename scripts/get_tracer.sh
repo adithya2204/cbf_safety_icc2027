@@ -2,6 +2,7 @@
 # Extract the exact tracer version used for a paper result from git history (nothing edited).
 #   icc2027/scripts/get_tracer.sh V35 [OUT_DIR]     # hardware result (Sec. VIII-C)
 #   icc2027/scripts/get_tracer.sh V58 [OUT_DIR]     # simulation result (Sec. VIII-D)
+#   icc2027/scripts/get_tracer.sh V59 [OUT_DIR]     # V58 + outline fixes (after the paper)
 # Run inside your cbf_safety clone. Default OUT_DIR: ~/icc2027_nodes. Commits: config/versions.yaml.
 # The file name (v35_smart_tracer.py / v58_smart_tracer.py) is what bench_monitor matches.
 set -euo pipefail
@@ -11,7 +12,8 @@ REPO=$(git rev-parse --show-toplevel)
 case "$VER" in
   V35) COMMIT=460edeefba1afcdba5b0ba3920fdce84dba563f0; BRANCH=archive/early-cbf-nodes ;;
   V58) COMMIT=f3485925042ffb4b0ddd692e7621ecc78d6023c2; BRANCH=main ;;
-  *) echo "unknown version $VER (V35 or V58)"; exit 1 ;;
+  V59) git -C "$REPO" fetch -q origin main; COMMIT=$(git -C "$REPO" rev-parse origin/main); BRANCH=main ;;
+  *) echo "unknown version $VER (V35, V58 or V59)"; exit 1 ;;
 esac
 if ! git -C "$REPO" cat-file -e "${COMMIT}^{commit}" 2>/dev/null; then
   git -C "$REPO" fetch origin "$BRANCH"

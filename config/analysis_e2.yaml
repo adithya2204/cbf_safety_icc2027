@@ -1,6 +1,6 @@
 # analyze_run.py settings for E2 (Gazebo, V58 + SLAM). Relative paths: this folder.
 tracer:
-  name: V58
+  name: V58                                  # run.yaml's "tracer" (V58 or V59) overrides this
   json_glob: 'cbf_map_FINAL_*.json'          # copy V58's saved map into the run folder
   markers_glob: last_cbf_map_markers.json    # fallback if the run ended before STABLE_COMPLETE
   marker_map: {contour_ns: pillar_contours, centroid_ns: centroids, centroid_id_offset: -1000,
@@ -16,7 +16,7 @@ map_topics:
   slam: [/map, /map_updates, /submap_list]
   tracer: [/cbf_contour_map, /cbf_map_markers]
   sensor: [/scan]
-process_roles: {tracer: [tracer_v58], slam: [slam], other: [gazebo, rviz]}
+process_roles: {tracer: [tracer_v58, tracer_v59], slam: [slam], other: [gazebo, rviz]}
 barrier: {d_safe: 0.10}                      # Fig. 4 of the paper uses d_safe = 0.10 m
 truth: truth_tb3_world.yaml
 accuracy: {match_radius: 0.30, grid_window_margin: 0.10}

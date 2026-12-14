@@ -24,8 +24,8 @@ done
 mkdir -p "$RUN"
 case "$(basename "$FILE")" in
   v35*) ANSWERS=("$SAFE" "$GAMMA" "$FRONT" "$STANDOFF" "$FRONTIER") ;;
-  v58*) ANSWERS=("$SAFE" "$GAMMA" "$FRONT" "$STANDOFF" "$ORBIT" "$FRONTIER") ;;
-  *) echo "file name must start with v35 or v58 (use get_tracer.sh)"; exit 1 ;;
+  v58*|v59*) ANSWERS=("$SAFE" "$GAMMA" "$FRONT" "$STANDOFF" "$ORBIT" "$FRONTIER") ;;
+  *) echo "file name must start with v35, v58 or v59 (use get_tracer.sh)"; exit 1 ;;
 esac
 {
   echo "tracer_file: $FILE"

@@ -12,6 +12,7 @@ topics:
   - {name: /scan}
 processes:
   - {label: tracer_v58, match: [v58_smart_tracer]}
+  - {label: tracer_v59, match: [v59_smart_tracer]}
   - {label: slam, match: [cartographer_node, occupancy_grid_node, slam_toolbox_node]}
   - {label: gazebo, match: [gzserver]}
   - {label: rviz, match: [rviz2]}

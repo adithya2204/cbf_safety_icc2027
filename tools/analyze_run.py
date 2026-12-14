@@ -785,6 +785,13 @@ def summary_md(res):
     return '\n'.join(L) + '\n'
 
 
+def json_default(o):
+    """NumPy numbers as numbers; anything else (e.g. a date from run.yaml) as text."""
+    if isinstance(o, (np.integer, np.floating)):
+        return o.item()
+    return str(o)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('run_dir')
@@ -797,7 +804,7 @@ def main():
     out = os.path.join(a.run_dir, 'analysis')
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, 'results.json'), 'w') as f:
-        json.dump(res, f, indent=1, default=float)
+        json.dump(res, f, indent=1, default=json_default)
     md = summary_md(res)
     with open(os.path.join(out, 'summary.md'), 'w') as f:
         f.write(md)

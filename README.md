@@ -41,6 +41,12 @@ two runs in that room (no ground truth there).
   fixes). Saves `~/cbf_map_FINAL_<time>.json` when it reaches STABLE_COMPLETE and publishes it
   once on `/cbf_contour_map`.
 
+* **V59** (`main` after Dec 2026): V58 plus two outline fixes, each behind a switch
+  (`FIX_GAP_WRAP`, `FIX_SMOOTH_ZEROS`; both False = V58). Found in E2 runs 1-2: V58's outline
+  had an inward notch about 1 m deep at 0 deg from the sweep centre in every run. A gap in the
+  radial sweep that crossed 0 deg was split in two and never filled, and the smoothing counted
+  empty bins as radius 0. V59 is presented as "after the paper", next to V58, never in its place.
+
 Both read their settings from start-up prompts; `scripts/run_tracer.sh` answers them with the
 paper's values (safe distance 0.20 m, gamma 1.0, front look-ahead 0.15 m, standoff 0.20 m,
 V58 orbit 300 deg, frontier exploration on) and records the answers in the run folder.
