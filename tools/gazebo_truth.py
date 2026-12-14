@@ -7,12 +7,14 @@ collision in the plane (x, y, yaw); roll and pitch are ignored.
 
     SDF=$(ros2 pkg prefix turtlebot3_gazebo)/share/turtlebot3_gazebo/models
     SDF=$SDF/turtlebot3_world/model.sdf
-    python3 gazebo_truth.py $SDF --start -2.0 -0.5 0 --kinds circle \
+    python3 gazebo_truth.py $SDF --start 0 0 0 --kinds circle \
         -o icc2027/config/truth_tb3_world.yaml
 
---start is the robot spawn pose in the world frame (x, y in m, yaw in deg); with the
-TurtleBot3 launch files the odometry frame starts there. turtlebot3_world.launch.py
-spawns at x_pose -2.0, y_pose -0.5 by default.
+--start is the pose of the odometry origin in the world frame (x, y in m, yaw in deg): the
+frame the tracer's map is written in. In TurtleBot3's Gazebo setup /odom is reported in world
+coordinates, so this is 0 0 0 there, not the spawn pose (E2 run 1, 14 Dec 2026). On the real
+robot the odometry origin is where the robot started.
+Repeated link names (the TurtleBot3 world names every pillar "symbol") are numbered.
 """
 
 import argparse
@@ -58,14 +60,28 @@ def objects_from_sdf(path, kinds=('circle', 'rect'), model_pose=(0.0, 0.0, 0.0))
                     out.append({'name': name, 'kind': 'rect', 'x': round(cp[0], 4),
                                 'y': round(cp[1], 4), 'w': sx, 'h': sy,
                                 'yaw_deg': round(math.degrees(cp[2]), 3)})
-    return out
+    return unique_names(out)
+
+
+def unique_names(objs):
+    """Number repeated names (name_1, name_2, ...) so every object can be told apart."""
+    counts = {}
+    for o in objs:
+        counts[o['name']] = counts.get(o['name'], 0) + 1
+    seen = {}
+    for o in objs:
+        if counts[o['name']] > 1:
+            seen[o['name']] = seen.get(o['name'], 0) + 1
+            o['name'] = f"{o['name']}_{seen[o['name']]} ({o['x']:+.2f}, {o['y']:+.2f})"
+    return objs
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('sdf')
     ap.add_argument('--start', nargs=3, type=float, metavar=('X', 'Y', 'YAW_DEG'),
-                    required=True, help='robot spawn pose in the world frame')
+                    required=True,
+                    help='odometry origin in the world frame (TurtleBot3 Gazebo: 0 0 0)')
     ap.add_argument('--kinds', nargs='+', default=['circle'], choices=['circle', 'rect'])
     ap.add_argument('--model-pose', nargs=3, type=float, default=[0.0, 0.0, 0.0],
                     metavar=('X', 'Y', 'YAW_DEG'), help='pose of the model in the world')

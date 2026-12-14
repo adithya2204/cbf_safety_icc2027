@@ -4,10 +4,15 @@
     ros2 launch icc2027/launch/slam_compare.launch.py slam:=slam_toolbox
     ros2 launch icc2027/launch/slam_compare.launch.py use_sim_time:=true # Gazebo or bag replay
     ros2 launch icc2027/launch/slam_compare.launch.py rviz:=false        # Pi replay
+    ros2 launch icc2027/launch/slam_compare.launch.py resolution:=0.01   # 0.01 m grid
 
 Cartographer is started through TurtleBot3's own launch file (turtlebot3_cartographer,
-its LDS configuration, 0.05 m grid), so nothing in it is tuned by us; that launch file opens
-its own RViz window as well. slam_toolbox uses icc2027/config/slam_toolbox_params.yaml.
+its LDS configuration), so nothing in its mapping is tuned by us. `resolution` and
+`publish_period_sec` are passed to that file's own arguments of the same names: they set the
+cell size and period of the PUBLISHED /map only. Cartographer's submaps stay at their
+configured 0.05 m, so a 0.01 m /map is the same map drawn on a finer grid (bigger, not more
+detailed). For slam_toolbox, `resolution` is its mapping resolution. TurtleBot3's own RViz
+window is off by default (cartographer_rviz:=true to show it).
 """
 
 import os
@@ -31,14 +36,20 @@ def _setup(context):
         share = get_package_share_directory('turtlebot3_cartographer')
         actions.append(IncludeLaunchDescription(
             PythonLaunchDescriptionSource(os.path.join(share, 'launch', 'cartographer.launch.py')),
-            launch_arguments={'use_sim_time': sim}.items()))
+            launch_arguments={
+                'use_sim_time': sim,
+                'resolution': LaunchConfiguration('resolution').perform(context),
+                'publish_period_sec': LaunchConfiguration('publish_period_sec').perform(context),
+                'use_rviz': LaunchConfiguration('cartographer_rviz').perform(context),
+            }.items()))
     elif slam == 'slam_toolbox':
-        share = get_package_share_directory('slam_toolbox')
-        actions.append(IncludeLaunchDescription(
-            PythonLaunchDescriptionSource(os.path.join(share, 'launch', 'online_async_launch.py')),
-            launch_arguments={'use_sim_time': sim,
-                              'slam_params_file': LaunchConfiguration('slam_params').perform(
-                                  context)}.items()))
+        actions.append(Node(
+            package='slam_toolbox', executable='async_slam_toolbox_node', name='slam_toolbox',
+            output='screen',
+            parameters=[LaunchConfiguration('slam_params').perform(context),
+                        {'use_sim_time': sim.lower() == 'true',
+                         'resolution': float(
+                             LaunchConfiguration('resolution').perform(context))}]))
     else:
         raise RuntimeError(f'slam:={slam}: use cartographer or slam_toolbox')
     if LaunchConfiguration('rviz').perform(context).lower() == 'true':
@@ -57,6 +68,12 @@ def generate_launch_description():
         DeclareLaunchArgument(
             'slam_params', default_value=os.path.join(ICC, 'config', 'slam_toolbox_params.yaml')),
         DeclareLaunchArgument('rviz', default_value='true'),
+        DeclareLaunchArgument('resolution', default_value='0.05',
+                              description='grid cell size of /map (m)'),
+        DeclareLaunchArgument('publish_period_sec', default_value='1.0',
+                              description='Cartographer /map period (s)'),
+        DeclareLaunchArgument('cartographer_rviz', default_value='false',
+                              description="TurtleBot3's own Cartographer RViz window"),
         DeclareLaunchArgument('rviz_config',
                               default_value=os.path.join(ICC, 'rviz', 'icc2027_compare.rviz')),
         OpaqueFunction(function=_setup),

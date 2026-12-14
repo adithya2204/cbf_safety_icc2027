@@ -245,6 +245,13 @@ def storage(run_dir, tracer_map, tracer_file_bytes, cfg, grid):
             'objects': len(geo['objects']),
             'parts': {k: {'bytes': mc.compact_json_bytes(v), 'points': mc.count_points(v)}
                       for k, v in parts.items()}}
+        core_keys = [k for k in ('primitives (centroid, radius)', 'boundary polygon')
+                     if k in parts]
+        if len(core_keys) == 2:
+            # the object-level map without the contours and raw points kept for checking
+            cb = json.dumps({k: parts[k] for k in core_keys}, separators=(',', ':')).encode()
+            out['tracer']['core'] = {'what': ' + '.join(core_keys), 'bytes': len(cb),
+                                     'bytes_gzip': mc.gzip_bytes(cb)}
         xy = mc.all_xy(geo)
         for res in cfg.get('grid_resolutions', [0.05, 0.01]):
             g = mc.equivalent_grid_bytes(xy, res, cfg.get('bytes_per_cell', 1))
@@ -382,6 +389,9 @@ def fig_storage(st, path, names):
     if st['tracer']:
         rows.append((f"{names['tracer']} map (JSON)", st['tracer']['bytes_json'], C_TRACER))
         rows.append((f"{names['tracer']} map (gzip)", st['tracer']['bytes_gzip'], C_TRACER))
+        if st['tracer'].get('core'):
+            rows.append((f"{names['tracer']} primitives + outline", st['tracer']['core']['bytes'],
+                         C_TRACER))
     g = st['slam'].get('grid')
     if g:
         rows.append((f"{names['slam']} grid, {g['resolution']:.2f} m (1 B/cell)",
@@ -690,6 +700,9 @@ def summary_md(res):
                  f"{t['points_total']} points (K), {t['objects']} objects")
         for k, v in t['parts'].items():
             L.append(f"  - {k}: {fmt_kb(v['bytes'])}, {v['points']} points")
+        if t.get('core'):
+            L.append(f"- object-level map only ({t['core']['what']}): {fmt_kb(t['core']['bytes'])}"
+                     f" JSON, {fmt_kb(t['core']['bytes_gzip'])} gzip")
         for e in st['equivalent_grids']:
             L.append(f"- grid over the tracer map's bounding box ({e['area_m2']:.1f} m2) at "
                      f"{e['resolution']:.2f} m: {fmt_kb(e['bytes'])}; tracer map = "

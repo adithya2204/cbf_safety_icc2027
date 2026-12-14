@@ -43,6 +43,9 @@ def metrics(res):
     m = {
         'tracer map, JSON': (_get(res, 'storage', 'tracer', 'bytes_json'), 'kB'),
         'tracer map, gzip': (_get(res, 'storage', 'tracer', 'bytes_gzip'), 'kB'),
+        'tracer primitives + outline': (_get(res, 'storage', 'tracer', 'core', 'bytes'), 'kB'),
+        'tracer primitives + outline, gzip': (_get(res, 'storage', 'tracer', 'core',
+                                                   'bytes_gzip'), 'kB'),
         'tracer map points K': (_get(res, 'storage', 'tracer', 'points_total'), ''),
         'tracer objects': (_get(res, 'storage', 'tracer', 'objects'), ''),
         'grid over same box, 0.01 m': (_eq(res, 0.01, 'bytes'), 'kB'),

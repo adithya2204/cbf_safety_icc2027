@@ -1,18 +1,20 @@
-# TurtleBot3 world, 9 pillars. NOT YET CHECKED against the model file: regenerate with
-#   python3 icc2027/tools/gazebo_truth.py <turtlebot3_world/model.sdf> --start -2.0 -0.5 0 \
-#       --kinds circle -o icc2027/config/truth_tb3_world.yaml
-# start_pose = spawn pose of turtlebot3_world.launch.py (x_pose -2.0, y_pose -0.5).
+# TurtleBot3 world, 9 pillars, checked against the model file on 14 Dec 2026 (same positions as
+# gazebo_truth.py gives for turtlebot3_world/model.sdf).
+# start_pose is the pose of the ODOMETRY ORIGIN in the world frame, not the spawn pose: in
+# TurtleBot3's Gazebo setup /odom is reported in world coordinates (E2 run 1: V58's pillar
+# centroids came out at world coordinates, and Cartographer's first map -> odom transform was
+# (2.03, 0.51), the spawn point). So the odometry origin is the world origin: [0, 0, 0].
 frame: world
 units: m
-verified: false
-start_pose: [-2.0, -0.5, 0.0]
+verified: true
+start_pose: [0.0, 0.0, 0.0]
 objects:
-  - {name: p1, kind: circle, x: -1.1, y: -1.1, r: 0.15}
-  - {name: p2, kind: circle, x: -1.1, y: 0.0, r: 0.15}
-  - {name: p3, kind: circle, x: -1.1, y: 1.1, r: 0.15}
-  - {name: p4, kind: circle, x: 0.0, y: -1.1, r: 0.15}
-  - {name: p5, kind: circle, x: 0.0, y: 0.0, r: 0.15}
-  - {name: p6, kind: circle, x: 0.0, y: 1.1, r: 0.15}
-  - {name: p7, kind: circle, x: 1.1, y: -1.1, r: 0.15}
-  - {name: p8, kind: circle, x: 1.1, y: 0.0, r: 0.15}
-  - {name: p9, kind: circle, x: 1.1, y: 1.1, r: 0.15}
+  - {name: 'p1 (-1.1, -1.1)', kind: circle, x: -1.1, y: -1.1, r: 0.15}
+  - {name: 'p2 (-1.1, +0.0)', kind: circle, x: -1.1, y: 0.0, r: 0.15}
+  - {name: 'p3 (-1.1, +1.1)', kind: circle, x: -1.1, y: 1.1, r: 0.15}
+  - {name: 'p4 (+0.0, -1.1)', kind: circle, x: 0.0, y: -1.1, r: 0.15}
+  - {name: 'p5 (+0.0, +0.0)', kind: circle, x: 0.0, y: 0.0, r: 0.15}
+  - {name: 'p6 (+0.0, +1.1)', kind: circle, x: 0.0, y: 1.1, r: 0.15}
+  - {name: 'p7 (+1.1, -1.1)', kind: circle, x: 1.1, y: -1.1, r: 0.15}
+  - {name: 'p8 (+1.1, +0.0)', kind: circle, x: 1.1, y: 0.0, r: 0.15}
+  - {name: 'p9 (+1.1, +1.1)', kind: circle, x: 1.1, y: 1.1, r: 0.15}

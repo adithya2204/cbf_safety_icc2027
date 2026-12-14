@@ -79,8 +79,12 @@ results/   e0/, e1/, e2/ run folders (bags and videos are git-ignored)
    python3-psutil`. Pi: `ros-humble-cartographer-ros` (for the replay) and `python3-psutil`.
 3. In `config/e1_laptop.yaml`, set `net_interfaces` to your Wi-Fi interface (`ip link`).
 4. Ground truth: re-measure box 1 and box 2 if they were moved (`config/truth_test_room.yaml`).
-   E2: regenerate `config/truth_tb3_world.yaml` with `tools/gazebo_truth.py` (the file in the
-   repo is marked `verified: false`).
+   E2: `config/truth_tb3_world.yaml` was checked against the TurtleBot3 world on 14 Dec 2026.
+   **start_pose means the pose of the odometry origin in the truth frame** (the frame the
+   tracer writes its map in). On the robot that is where it started. In TurtleBot3's Gazebo
+   setup `/odom` is reported in world coordinates, so for E2 it is `[0, 0, 0]`, not the spawn
+   pose (found in E2 run 1: pillar centroids at world coordinates, first map -> odom
+   transform = the spawn point).
 5. Do **E2 first**: it tests every tool without risking the robot.
 
 ## E2: Gazebo, V58 (one PC)
@@ -90,17 +94,35 @@ All commands run from the top of your cbf_safety clone.
 ```bash
 RUN=$(icc2027/scripts/new_run.sh e2 run01)              # .../icc2027/results/e2/run01
 # T1  ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
-# T2  ros2 launch icc2027/launch/slam_compare.launch.py use_sim_time:=true
+# T2  ros2 launch icc2027/launch/slam_compare.launch.py use_sim_time:=true   [resolution:=0.01]
 # T3  python3 icc2027/tools/bench_monitor.py --config icc2027/config/e2_gazebo.yaml --out $RUN \
 #         --ros-args -p use_sim_time:=true
 # T4  icc2027/scripts/run_tracer.sh ~/icc2027_nodes/v58_smart_tracer.py $RUN --sim
-# ... wait for "STABLE_COMPLETE" (map saved) ...
-# T5  icc2027/scripts/save_slam_state.sh $RUN cartographer
+# ... wait for "MISSION COMPLETE" and "Final map -> ..." ...
+# T0  icc2027/scripts/save_slam_state.sh $RUN cartographer      (before stopping anything)
 # then Ctrl+C in T3 (monitor), T4, T2, T1; copy the newest ~/cbf_map_FINAL_*.json into $RUN
 python3 icc2027/tools/analyze_run.py $RUN --config icc2027/config/analysis_e2.yaml
 ```
 
 CPU numbers from E2 include Gazebo on the same machine: use E1 for compute claims.
+Every T terminal needs `RUN` set (`RUN=.../icc2027/results/e2/runNN`). If a monitor was
+started and stopped by mistake, move its `monitor_*.jsonl.gz` into `$RUN/aborted/`: the
+analysis merges every monitor log in the run folder.
+
+**Grid resolution.** The paper compares with a 0.01 m grid; TurtleBot3's Cartographer
+publishes 0.05 m. `resolution:=0.01` makes Cartographer publish /map at 0.01 m, so the 0.01 m
+size and traffic are measured instead of computed. Its submaps are still built at 0.05 m:
+the 0.01 m grid is the same map on a finer grid, larger but not more detailed. Report it as
+"Cartographer's map published at 0.01 m", next to the 0.05 m runs.
+
+**What E2 run 1 showed (14 Dec 2026, one run).** V58 map 5.8 kB (9 pillars, 15-vertex
+outline), 2.3 kB gzip; primitives + outline alone 0.9 kB, 0.4 kB gzip. Cartographer's 0.05 m
+grid 14.4 kB raw but 0.6 kB gzip: compressed, a real 0.05 m SLAM grid of this world is
+smaller than the full tracer file. `/map` traffic 5.2 MB over the run (1 Hz, whole grid each
+time) against one 5.8 kB tracer message. Pillar centres: V58 0.2-7.9 cm, the SLAM grid
+1.3-4.0 cm from the world file. The outline had a notch into one pillar (radial sweep hit the
+pillar before the wall). The paper's Fig. 5 run (19 vertices, 8.3 KB) came from the same code
+(V57 and V58 differ only in the file's description).
 
 ## E1: hardware, V35 (Pi + laptop)
 
