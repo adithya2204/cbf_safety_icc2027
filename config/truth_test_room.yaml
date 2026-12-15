@@ -8,6 +8,6 @@ units: m
 verified: true
 objects:
   - {name: box1, kind: rect, x: -1.2035, y: -0.866, w: 0.155, h: 0.20, yaw_deg: 0.0}
-  - {name: box2, kind: rect, x: -2.16, y: -0.641, w: 0.15, h: 0.15, yaw_deg: 0.0}
+  # - {name: box2, kind: rect, x: -2.16, y: -0.641, w: 0.15, h: 0.15, yaw_deg: 0.0}   # removed from the room for the single-obstacle E1 series (15 Dec)
 # thin box (Dell monitor box, 38 x 7 cm): position not measured, so not listed.
 start_pose: null   # set per run in run.yaml: [x m, y m, heading deg] of the axle centre at start
