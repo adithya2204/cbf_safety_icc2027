@@ -2,12 +2,12 @@
 # sizes to about +-0.3 cm, positions from the walls to 1-2 cm).
 # Frame: origin where the far sturdy wall meets the thermocol wall nearest the original start;
 # the room lies in the third quadrant (negative x and y).
-# CHECK BEFORE E1: the boxes are placed by hand; re-measure their centres if they were moved.
+# box2 moved 15 Dec 2026 (y -0.492 -> -0.641) to widen its gap to the wall for E1; re-measure if moved again.
 frame: room
 units: m
 verified: true
 objects:
   - {name: box1, kind: rect, x: -1.2035, y: -0.866, w: 0.155, h: 0.20, yaw_deg: 0.0}
-  - {name: box2, kind: rect, x: -2.16, y: -0.492, w: 0.15, h: 0.15, yaw_deg: 0.0}
+  - {name: box2, kind: rect, x: -2.16, y: -0.641, w: 0.15, h: 0.15, yaw_deg: 0.0}
 # thin box (Dell monitor box, 38 x 7 cm): position not measured, so not listed.
 start_pose: null   # set per run in run.yaml: [x m, y m, heading deg] of the axle centre at start
