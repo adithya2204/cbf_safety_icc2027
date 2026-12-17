@@ -25,3 +25,9 @@ V59:
   rdp_note: "V56 raised the outline RDP tolerance 0.11 -> 0.15 m. On E2 runs 1-2, 0.15 m gave 13-14
              vertices with wall points up to 15-20 cm off the outline; 0.10 m gives 18-19 (the paper's
              Fig. 5 has 19, so Fig. 5 most likely predates V56; old files not found, hypothesis)."
+  display_note: "FIX_FRAME_LOCKED changes only how RViz draws the markers. They are in odom; with Fixed
+             Frame map, RViz places each with Cartographer's map->odom at arrival, which jumps by several
+             degrees during fast turns (up to 17 deg in one run), and the final outline froze 3.7 deg / 5 cm
+             off the grid. With the switch, all markers are re-sent frame_locked at MISSION COMPLETE and
+             settle on the grid about 0.5 s later (locked for the whole run they shook with every jump).
+             The saved map is the same either way."

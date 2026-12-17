@@ -59,8 +59,8 @@ The results, logs, maps and analysis tools in this repository are public. The RO
 
 | Paper claim | Experiment | What is measured |
 |---|---|---|
-| Hardware map of raw boundary points, about 1160 points and 20 KB, about 94 % below a 0.01 m grid (Sec. VIII-C) | **E1**, V35 on the TurtleBot3 | map size and point count K; the same against a real SLAM grid and SLAM's saved state |
-| Simulation map of 9 primitives and a 19-vertex outline, 8.3 KB, about 97 % below a 0.01 m grid (Sec. VIII-D) | **E2**, V58/V59 in Gazebo | the same, plus pillar positions against the world file |
+| Hardware map of raw boundary points, about 1160 points and 20 KB, about 94 % below a 0.01 m grid (Sec. VIII-C) | **E1**, the paper's hardware version on the TurtleBot3 | map size and point count K; the same against a real SLAM grid and SLAM's saved state |
+| Simulation map of 9 primitives and a 19-vertex outline, 8.3 KB, about 97 % below a 0.01 m grid (Sec. VIII-D) | **E2**, the simulation version in Gazebo | the same, plus pillar positions against the world file |
 | The map can be shared over a limited link (Sec. I, VII-D) | E1, E2 | bytes on the map topics during the run; SLAM re-sends its whole grid every period |
 | No SLAM back end; runs on a Raspberry Pi 4 (Sec. VIII) | E1 | CPU and memory of the tracer and of SLAM |
 | The barrier h stays non-negative (Figs. 1 and 4) | E1, E2 (E0 for Fig. 1) | h recomputed from `/scan`; intervention rates in teleop runs |
@@ -75,7 +75,7 @@ The paper's numbers depend on the room. The hardware test room here (2.79 x 1.73
 flowchart LR
     subgraph PI["TurtleBot3 Burger (Raspberry Pi 4)"]
         bringup["turtlebot3_bringup<br/>LiDAR + base"]
-        tracer["tracer under test<br/>(V35, run unchanged)"]
+        tracer["tracer under test<br/>(paper version, unchanged)"]
         monpi["bench_monitor<br/>CPU, topic bytes"]
         bag["record_bag"]
     end
@@ -105,9 +105,9 @@ E1 (hardware) runs the tracer on the Pi and Cartographer on the laptop, as drawn
 
 ![Hardware run filmed from above: the TurtleBot3 explores the test room, traces the walls and the box, and stops on its own](images/hardware_run.gif)
 
-*E1 run 1, about 10x speed. V35 runs on the robot's Raspberry Pi 4.*
+*E1 run 1, about 10x speed. The tracer runs on the robot's Raspberry Pi 4.*
 
-One run (V35 on the Pi 4, test room with one box, Cartographer at 0.05 m on the laptop). Full numbers: [`results/e1/run01/analysis/summary.md`](results/e1/run01/analysis/summary.md).
+One run (the paper's hardware version on the Pi 4, test room with one box, Cartographer at 0.05 m on the laptop). Full numbers: [`results/e1/run01/analysis/summary.md`](results/e1/run01/analysis/summary.md).
 
 | Measure | Value |
 |---|---|
@@ -127,7 +127,7 @@ The saving (80 %) is smaller than the paper's 94 % because the room is smaller: 
 
 ### E2: simulation
 
-Three runs in the Gazebo TurtleBot3 world (V59 with outline RDP tolerance 0.07 m; Cartographer publishing its grid at 0.01 m). Values are median [min-max]. Full table: [`results/e2/summary_table.md`](results/e2/summary_table.md).
+Three runs in the Gazebo TurtleBot3 world (the current version, with an outline simplification tolerance of 0.07 m; Cartographer publishing its grid at 0.01 m). Values are median [min-max]. Full table: [`results/e2/summary_table.md`](results/e2/summary_table.md).
 
 <p align="center">
   <img src="results/e2/v59_r3/analysis/figures/overlay.png" width="44%" alt="E2 overlay: tracer outline and fitted pillars in blue over Cartographer's grid, ground truth dashed">
@@ -164,36 +164,30 @@ Failed runs are kept and documented, never deleted.
   <img src="results/e1/limitation_two_boxes/overlay.png" width="40%" alt="Two-box run: the first box and the room are traced, the second box is not">
 </p>
 
-*E1 with two boxes ([`results/e1/limitation_two_boxes/`](results/e1/limitation_two_boxes/NOTE.md)): the first box and the room were traced, the second box (right) never was. V35 counts a surface as already mapped within 0.45 m of a traced contour and turns away from a mapped surface closer than 0.5 m. With the first box in the middle of a 1.73 m wide room, both lanes beside it were closed to the robot.*
+*E1 with two boxes ([`results/e1/limitation_two_boxes/`](results/e1/limitation_two_boxes/NOTE.md)): the first box and the room were traced, the second box (right) never was. The hardware version counts a surface as already mapped within 0.45 m of a traced contour and turns away from a mapped surface closer than 0.5 m. With the first box in the middle of a 1.73 m wide room, both lanes beside it were closed to the robot.*
 
 - [`results/e1/failed_run01_wifi/`](results/e1/failed_run01_wifi/NOTE.md): Cartographer lost track during the run, so its comparison is unusable; `run01/` is the repeat.
-- `results/e2/archive_2026-12-15/`: the earlier E2 runs (V58, and V59 trials at other RDP tolerances and grid resolutions) that led to the final settings.
+- `results/e2/archive_2026-12-15/`: the earlier E2 runs (the paper's simulation version, and trials of the current version at other outline tolerances and grid resolutions) that led to the final settings.
 
 ---
 
 ## Which code was run
 
-`config/versions.yaml`, extracted by `scripts/get_tracer.sh` from `cbf_safety`:
+Three versions of the tracer from `cbf_safety` appear in this repository. Each one is run exactly as it was at a fixed commit; `scripts/get_tracer.sh` extracts it and `config/versions.yaml` lists the commits with more detail. The short labels in the second column are what the scripts, file names, log process names and figure legends use.
 
-| Version | Commit | Used for | Map it saves |
-|---|---|---|---|
-| **V35** | `460edee` (branch `archive/early-cbf-nodes`, 13 Apr 2026) | Paper's hardware result (Sec. VIII-C); E1 | None: its map exists only as `/cbf_map_markers`, re-sent whole each time a trace closes |
-| **V58** | `f348592` (`main`, 28 Nov 2026) | Paper's simulation result (Sec. VIII-D) | `~/cbf_map_FINAL_<time>.json` at STABLE_COMPLETE, published once on `/cbf_contour_map` |
-| **V59** | `140ec06` (`main`, 15 Dec 2026) | E2 (after the paper) | as V58 |
+| Version | Label | `cbf_safety` commit | Used for | Map it saves |
+|---|---|---|---|---|
+| Paper's hardware version (reactive tracing) | V35 | `460edee` (branch `archive/early-cbf-nodes`) | Paper's hardware result (Sec. VIII-C); E1 | None: its map exists only as the `/cbf_map_markers` topic, re-sent whole each time a trace closes |
+| Paper's simulation version (shape fitting) | V58 | `f348592` (`main`) | Paper's simulation result (Sec. VIII-D) | A JSON file (`~/cbf_map_FINAL_<time>.json`) when it finishes, also published once on `/cbf_contour_map` |
+| Current version | V59 | `140ec06` (`main`) | E2 (after the paper) | Same as the simulation version |
 
-**V35** is the reactive-tracing node of the hardware result. It draws each trace as a line strip in `odom` (Fig. 3a), joins a boundary's first and last points with a straight segment (the closure limitation in Sec. VIII-C) and corrects odometry by translation only. The analysis rebuilds its map from the last marker message and encodes the points as the V58 JSON does (4 decimals, about 17 bytes per point; 1160 points x 17 B is about 20 KB, which matches the paper).
+**The hardware version** traces boundaries reactively and keeps the raw traced points. It joins a boundary's first and last points with a straight segment (the closure limitation in Sec. VIII-C) and corrects odometry by translation only. Since it saves no file, the analysis rebuilds its map from the last marker message and encodes the points as the simulation version's JSON does (4 decimals, about 17 bytes per point; 1160 points x 17 B is about 20 KB, which matches the paper).
 
-**V58** is the primitive-fitting node (the paper's V57 plus hardware fixes).
+**The simulation version** fits shapes to what it traces: a circle or polygon per object and one simplified outline for the room.
 
-**V59** is V58 plus two outline fixes, each behind a switch (`FIX_GAP_WRAP`, `FIX_SMOOTH_ZEROS`; both False gives V58). E2 runs 1-2 showed an inward notch about 1 m deep at 0 deg from the sweep centre in every V58 outline: a gap in the radial sweep that crossed 0 deg was split in two and never filled, and the smoothing counted empty bins as radius 0. V59 also makes the outline RDP tolerance a ROS parameter (`rdp_epsilon`, default 0.10 m; V58 used 0.15 m, which kept only 13-14 vertices and left wall points up to 15-20 cm off the outline). V56 had raised the tolerance from 0.11 m against hardware scan noise, so the paper's Fig. 5 (19 vertices) most likely predates V56 (a hypothesis; the old files were not found). V59 is presented as "after the paper", next to V58, never in its place.
+**The current version** is the simulation version with two fixes to the room outline, made after the paper. In E2 the simulation version's outline had an inward notch about 1 m deep in every run: a gap in its radial sweep that crossed 0 deg was split in two and never filled, and empty bins were counted as radius 0. The current version also makes the outline simplification tolerance a ROS parameter (`rdp_epsilon`, default 0.10 m; the simulation version used 0.15 m, which kept only 13-14 outline vertices). Results from it are reported as "after the paper", next to the simulation version, never in its place.
 
-<details>
-<summary>V59's display switch, FIX_FRAME_LOCKED</summary>
-
-The tracer's markers are in `odom`. With Fixed Frame `map`, RViz places each marker with Cartographer's `map->odom` at arrival and keeps it there. That transform jumps by several degrees for a fraction of a second during fast turns (up to 17 deg in one run), and the final outline, sent once at MISSION COMPLETE, froze 3.7 deg and 5 cm off the grid. With the switch, at MISSION COMPLETE all markers are sent once more as frame_locked, so they settle on the grid about 0.5 s later. During the run they stay unlocked: locked for the whole run, they shook with every jump. The saved map is the same either way.
-</details>
-
-All three read their settings from start-up prompts. `scripts/run_tracer.sh` answers them with the paper's values (safe distance 0.20 m, gamma 1.0, front look-ahead 0.15 m, standoff 0.20 m, V58/V59 orbit 300 deg, frontier exploration on) and records the answers and the file's sha256 in the run folder. All three treat the scan origin as the robot centre (the LiDAR is really 4.5 cm behind the axle).
+All three read their settings from start-up prompts. `scripts/run_tracer.sh` answers them with the paper's values (safe distance 0.20 m, gamma 1.0, front look-ahead 0.15 m, standoff 0.20 m, minimum orbit 300 deg for the simulation and current versions, frontier exploration on) and records the answers and the file's sha256 in the run folder. All three treat the scan origin as the robot centre (the LiDAR is really 4.5 cm behind the axle).
 
 **SLAM.** Cartographer through TurtleBot3's own launch file (`turtlebot3_cartographer`, LDS configuration), the method of the paper's reference [2], already configured for this robot by its maintainers, so the comparison involves no tuning by us. Its grid is 0.05 m by default; `resolution:=0.01` makes it publish `/map` at 0.01 m, so the paper's 0.01 m comparison is measured, not computed. Its submaps are still built at 0.05 m, so the finer grid is larger but not more detailed. `slam:=slam_toolbox` (package defaults, `config/slam_toolbox_params.yaml`) is the alternative. None of the tracers publishes `map -> odom`, so SLAM can use the frame name `map`.
 
@@ -245,7 +239,7 @@ cd ~/turtlebot3_ws && colcon build --packages-select cbf_safety && source instal
 cd ~
 git clone git@github.com:adithya2204/cbf_safety_icc2027.git
 cd ~/cbf_safety_icc2027
-scripts/get_tracer.sh V35 && scripts/get_tracer.sh V58 && scripts/get_tracer.sh V59
+scripts/get_tracer.sh V35 && scripts/get_tracer.sh V58 && scripts/get_tracer.sh V59   # labels from the table above
 #   writes ~/icc2027_nodes/v35_smart_tracer.py, v58_..., v59_...
 sudo apt install ros-humble-turtlebot3-cartographer ros-humble-slam-toolbox python3-psutil
 ```
@@ -293,7 +287,7 @@ CPU numbers from E2 include Gazebo on the same machine: use E1 for compute claim
 
 ### E1: hardware (Pi + laptop)
 
-Before the first E1 run, do a **compute check on the Pi** with the wheels off the floor: `run_tracer.sh ... --frontier n` (V35 then only filters `/cmd_vel_raw`, which nobody sends) with the Pi monitor running for 60 s. In `summary_pi.json`, `/cmd_vel` should be close to 20 Hz. If it is much lower, run V35 on the laptop and say so in `run.yaml`.
+Before the first E1 run, do a **compute check on the Pi** with the wheels off the floor: `run_tracer.sh ... --frontier n` (the tracer then only filters `/cmd_vel_raw`, which nobody sends) with the Pi monitor running for 60 s. In `summary_pi.json`, `/cmd_vel` should be close to 20 Hz. If it is much lower, run the tracer on the laptop and say so in `run.yaml`.
 
 Every run: check `date` on both machines (the Pi has no real-time clock), mark the start pose on the floor, measure it in the room frame, start the recordings, then:
 
@@ -334,7 +328,7 @@ Same as E1 with `--frontier n` and `ros2 run turtlebot3_teleop teleop_keyboard -
 
 ## After each run
 
-The run folder should hold `run.yaml` (filled in), `tracer_answers.yaml`, `tracer_console.log`, `monitor_*.jsonl.gz`, `summary_*.json`, `last_map.pgm/.yaml`, `last_cbf_map_markers.json` (and for V58/V59 `cbf_map_FINAL_*.json`) and `cartographer.pbstream`. `analyze_run.py` writes `analysis/summary.md`, `results.json` and `figures/` (storage, map bytes over time, CPU over time, barrier, and the overlay of the tracer map on the SLAM grid with the ground truth). Then:
+The run folder should hold `run.yaml` (filled in), `tracer_answers.yaml`, `tracer_console.log`, `monitor_*.jsonl.gz`, `summary_*.json`, `last_map.pgm/.yaml`, `last_cbf_map_markers.json` (and, for the simulation and current versions, `cbf_map_FINAL_*.json`) and `cartographer.pbstream`. `analyze_run.py` writes `analysis/summary.md`, `results.json` and `figures/` (storage, map bytes over time, CPU over time, barrier, and the overlay of the tracer map on the SLAM grid with the ground truth). Then:
 
 ```bash
 python3 tools/summarize_runs.py results/e1/run* -o results/e1
@@ -354,7 +348,7 @@ writes `summary_table.md/.csv/.tex`. Upload the run's videos to the Drive folder
 - The "grid over the same box" is the paper's method (bounding box / resolution², 1 byte per cell). A real SLAM grid also covers unknown space around the room, so it is usually larger; both are reported.
 - The swarm table in each summary is arithmetic from one measured robot, not a multi-robot experiment.
 - The barrier is recomputed from `/scan` with a fixed d_safe. The node changes its margin by state, so this is a check of clearance, not the node's internal value.
-- V35's map size is that of its marker contents encoded like the V58 file; V35 itself writes no file.
+- The hardware version writes no map file; its size is that of its marker contents encoded like the simulation version's file.
 - Map accuracy: ruler ground truth (box sizes about ±0.3 cm, positions 1-2 cm); the start pose is measured by hand for each run.
 - E1 is one run, and E2 is three runs of one world: enough for the median and range shown, not for wider statistics.
 
