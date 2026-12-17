@@ -1,0 +1,6 @@
+[INFO] [1797322297.984311391] [icc_bench_monitor_sim_pc]: subscribed /map [nav_msgs/msg/OccupancyGrid]
+[INFO] [1797322297.996770119] [icc_bench_monitor_sim_pc]: subscribed /submap_list [cartographer_ros_msgs/msg/SubmapList]
+[INFO] [1797322297.997474147] [icc_bench_monitor_sim_pc]: subscribed /scan [sensor_msgs/msg/LaserScan]
+[INFO] [1797322297.997721219] [icc_bench_monitor_sim_pc]: logging to /home/adithya/turtlebot3_ws/src/cbf_safety/icc2027/results/e2/v59_r2/monitor_sim_pc_20261215_134137.jsonl.gz
+[INFO] [1797322324.634830272] [icc_bench_monitor_sim_pc]: subscribed /cbf_contour_map [std_msgs/msg/String]
+[INFO] [1797322324.652325999] [icc_bench_monitor_sim_pc]: subscribed /cbf_map_markers [visualization_msgs/msg/MarkerArray]

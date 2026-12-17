@@ -1,0 +1,12 @@
+id: e1_run01
+experiment: e1
+date: "2026-12-15"
+tracer: V35
+slam: Cartographer
+tracer_ran_on: pi
+room: test_room
+start_pose: [-0.566, -0.47, 180.0]   # axle centre, room frame
+end_reason: null           # e.g. STABLE_COMPLETE, Ctrl+C after full coverage, stuck at ...
+videos: []                 # phone and screen-recording file names
+clocks_checked: false      # 'date' on Pi and laptop agree within ~0.1 s
+notes: "single obstacle (box1 only)"

@@ -1,0 +1,417 @@
+{
+ "run_dir": "/tmp/e1/run01",
+ "run": {
+  "id": "e1_run01",
+  "experiment": "e1",
+  "date": "2026-12-15",
+  "tracer": "V35",
+  "slam": "Cartographer",
+  "tracer_ran_on": "pi",
+  "room": "test_room",
+  "start_pose": [
+   -0.566,
+   -0.47,
+   180.0
+  ],
+  "end_reason": null,
+  "videos": [],
+  "clocks_checked": false,
+  "notes": "single obstacle (box1 only); Cartographer at default 0.05 m"
+ },
+ "notes": [],
+ "monitors": [
+  {
+   "label": "laptop",
+   "host": "Adi",
+   "records": 7625
+  },
+  {
+   "label": "pi",
+   "host": "ubuntu",
+   "records": 5481
+  }
+ ],
+ "tracer_map_source": "rebuilt from the last marker message (last_cbf_map_markers.json), points rounded to 4 decimals as in the V57/V58 JSON",
+ "storage": {
+  "tracer": {
+   "bytes_json": 11089,
+   "bytes_json_compact": 11089,
+   "bytes_gzip": 3836,
+   "points_total": 666,
+   "objects": 1,
+   "parts": {
+    "object traces": {
+     "bytes": 1178,
+     "points": 73
+    },
+    "boundary traces": {
+     "bytes": 9800,
+     "points": 593
+    }
+   }
+  },
+  "slam": {
+   "grid": {
+    "width": 132,
+    "height": 120,
+    "resolution": 0.05000000074505806,
+    "cells_bytes": 15840,
+    "cells_gzip_bytes": 741,
+    "known_cells": 4257,
+    "file": "last_map.yaml"
+   },
+   "state_files": {
+    "cartographer.pbstream": 984196
+   },
+   "state_bytes_total": 984196
+  },
+  "equivalent_grids": [
+   {
+    "resolution": 0.05,
+    "nx": 61,
+    "ny": 36,
+    "area_m2": 5.38352175,
+    "bytes": 2196,
+    "tracer_share_percent": 504.96357012750457,
+    "reduction_percent": -404.96357012750457
+   },
+   {
+    "resolution": 0.01,
+    "nx": 302,
+    "ny": 179,
+    "area_m2": 5.38352175,
+    "bytes": 54058,
+    "tracer_share_percent": 20.51315253986459,
+    "reduction_percent": 79.48684746013541
+   }
+  ]
+ },
+ "bandwidth": {
+  "/map": {
+   "role": "slam",
+   "monitor": "laptop",
+   "msgs": 250,
+   "bytes_total": 2650060,
+   "bytes_per_msg": {
+    "n": 250,
+    "mean": 10600.24,
+    "min": 3584.0,
+    "p50": 14020.0,
+    "p95": 16076.0,
+    "max": 16076.0
+   },
+   "interval_s_median": 1.0,
+   "duration_s": 249.99870014190674,
+   "bytes_per_s": 10600.295115517587
+  },
+  "/submap_list": {
+   "role": "slam",
+   "monitor": "laptop",
+   "msgs": 799,
+   "bytes_total": 280608,
+   "bytes_per_msg": {
+    "n": 799,
+    "mean": 351.19899874843554,
+    "min": 96.0,
+    "p50": 384.0,
+    "p95": 600.0,
+    "max": 600.0
+   },
+   "interval_s_median": 0.2999999523162842,
+   "duration_s": 250.7966001033783,
+   "bytes_per_s": 1118.8668422312483
+  },
+  "/cbf_map_markers": {
+   "role": "tracer",
+   "monitor": "laptop",
+   "msgs": 2,
+   "bytes_total": 18904,
+   "bytes_per_msg": {
+    "n": 2,
+    "mean": 9452.0,
+    "min": 2216.0,
+    "p50": 9452.0,
+    "p95": 15964.4,
+    "max": 16688.0
+   },
+   "interval_s_median": 114.9151999950409,
+   "duration_s": 114.9151999950409,
+   "bytes_per_s": 164.50391245732325
+  },
+  "/scan": {
+   "role": "sensor",
+   "monitor": "laptop",
+   "msgs": 1183,
+   "bytes_total": 3482752,
+   "bytes_per_msg": {
+    "n": 1183,
+    "mean": 2944.0,
+    "min": 2944.0,
+    "p50": 2944.0,
+    "p95": 2944.0,
+    "max": 2944.0
+   },
+   "interval_s_median": 0.2011500597000122,
+   "duration_s": 249.59649991989136,
+   "bytes_per_s": 13953.529000277642
+  }
+ },
+ "network": {
+  "pi:wlan0": {
+   "sent_B_per_s": 446453.01221909764,
+   "recv_B_per_s": 154220.9120252115,
+   "duration_s": 291.73600006103516
+  }
+ },
+ "compute": {
+  "laptop:slam": {
+   "host": "Adi",
+   "label": "slam",
+   "samples": 250,
+   "cpu_percent": {
+    "n": 250,
+    "mean": 11.3724,
+    "min": 0.0,
+    "p50": 12.0,
+    "p95": 16.1,
+    "max": 29.1
+   },
+   "rss_mb": {
+    "n": 250,
+    "mean": 78.73440000000001,
+    "min": 72.7,
+    "p50": 78.5,
+    "p95": 86.8,
+    "max": 87.1
+   }
+  },
+  "laptop:rviz": {
+   "host": "Adi",
+   "label": "rviz",
+   "samples": 250,
+   "cpu_percent": {
+    "n": 250,
+    "mean": 9.6392,
+    "min": 0.0,
+    "p50": 9.5,
+    "p95": 13.0,
+    "max": 18.0
+   },
+   "rss_mb": {
+    "n": 250,
+    "mean": 196.72239999999996,
+    "min": 184.3,
+    "p50": 196.1,
+    "p95": 200.6,
+    "max": 200.8
+   }
+  },
+  "pi:tb3_bringup": {
+   "host": "ubuntu",
+   "label": "tb3_bringup",
+   "samples": 293,
+   "cpu_percent": {
+    "n": 293,
+    "mean": 31.179522184300335,
+    "min": 0.0,
+    "p50": 38.4,
+    "p95": 55.379999999999995,
+    "max": 71.3
+   },
+   "rss_mb": {
+    "n": 293,
+    "mean": 51.51296928327646,
+    "min": 50.2,
+    "p50": 51.599999999999994,
+    "p95": 52.1,
+    "max": 52.3
+   }
+  },
+  "pi:lidar_driver": {
+   "host": "ubuntu",
+   "label": "lidar_driver",
+   "samples": 293,
+   "cpu_percent": {
+    "n": 293,
+    "mean": 3.060750853242321,
+    "min": 0.0,
+    "p50": 3.0,
+    "p95": 5.0,
+    "max": 16.9
+   },
+   "rss_mb": {
+    "n": 293,
+    "mean": 20.73003412969284,
+    "min": 20.1,
+    "p50": 20.8,
+    "p95": 20.9,
+    "max": 21.0
+   }
+  },
+  "pi:bag_record": {
+   "host": "ubuntu",
+   "label": "bag_record",
+   "samples": 289,
+   "cpu_percent": {
+    "n": 289,
+    "mean": 27.05017301038062,
+    "min": 0.0,
+    "p50": 28.0,
+    "p95": 31.7,
+    "max": 91.9
+   },
+   "rss_mb": {
+    "n": 289,
+    "mean": 63.08166089965399,
+    "min": 22.7,
+    "p50": 63.6,
+    "p95": 63.6,
+    "max": 63.7
+   }
+  },
+  "pi:tracer_v35": {
+   "host": "ubuntu",
+   "label": "tracer_v35",
+   "samples": 169,
+   "cpu_percent": {
+    "n": 169,
+    "mean": 38.83846153846154,
+    "min": 0.0,
+    "p50": 37.9,
+    "p95": 55.83999999999998,
+    "max": 101.2
+   },
+   "rss_mb": {
+    "n": 169,
+    "mean": 80.65917159763315,
+    "min": 3.3,
+    "p50": 83.8,
+    "p95": 84.1,
+    "max": 84.1
+   }
+  }
+ },
+ "real_time_factor": 1.0,
+ "barrier": {
+  "d_safe": 0.2,
+  "scans": 1187,
+  "front": {
+   "D_min_m": 0.0796,
+   "h_min": -0.03366384000000001,
+   "h_min_at_s": 1797338356.1406,
+   "scans_h_negative": 262,
+   "fraction_h_negative": 0.22072451558550968
+  },
+  "rear": {
+   "D_min_m": 0.0224,
+   "h_min": -0.03949824000000001,
+   "h_min_at_s": 1797338421.8255,
+   "scans_h_negative": 343,
+   "fraction_h_negative": 0.2889637742207245
+  },
+  "front_true": {
+   "D_min_m": 0.0419,
+   "h_min": -0.03824439000000001,
+   "h_min_at_s": 1797338356.1406,
+   "scans_h_negative": 282,
+   "fraction_h_negative": 0.2375737152485257
+  },
+  "rear_true": {
+   "D_min_m": 0.0662,
+   "h_min": -0.035617560000000006,
+   "h_min_at_s": 1797338421.8255,
+   "scans_h_negative": 319,
+   "fraction_h_negative": 0.2687447346251053
+  }
+ },
+ "intervention": null,
+ "map_from_odom_first": {
+  "k": "tf",
+  "t": 1797338248.6011,
+  "parent": "map",
+  "child": "odom",
+  "x": 0.03719,
+  "y": -0.00312,
+  "yaw": -0.014773
+ },
+ "map_from_odom_last": {
+  "k": "tf",
+  "t": 1797338465.9466,
+  "parent": "map",
+  "child": "odom",
+  "x": 1.85625,
+  "y": -1.33715,
+  "yaw": 1.064866,
+  "last": true
+ },
+ "odometry_drift_seen_by_slam": {
+  "cm": 225.5795940350102,
+  "deg": 61.85875809772469
+ },
+ "accuracy": [
+  {
+   "name": "box1",
+   "kind": "rect",
+   "truth": {
+    "name": "box1",
+    "kind": "rect",
+    "x": 0.6375000000000002,
+    "y": 0.3960000000000001,
+    "w": 0.155,
+    "h": 0.2,
+    "yaw_deg": -180.0
+   },
+   "tracer": {
+    "points": 72,
+    "x": 0.6422,
+    "y": 0.3918,
+    "w": 0.298236,
+    "h": 0.3458319999999999,
+    "w_error_cm": 14.3236,
+    "h_error_cm": 14.58319999999999,
+    "centre_error_cm": 0.6303173803727693
+   }
+  }
+ ],
+ "truth": {
+  "file": "/home/claude/cbf_safety/icc2027/config/truth_test_room.yaml",
+  "start_pose": [
+   -0.566,
+   -0.47,
+   180.0
+  ]
+ },
+ "swarm": {
+  "note": "from one measured robot, assuming each of N robots sends its whole map once per SLAM publish period",
+  "period_s": 1.0,
+  "slam_msg_bytes": 14020.0,
+  "tracer_map_bytes": 11089,
+  "rows": [
+   {
+    "robots": 1,
+    "slam_B_per_s": 14020.0,
+    "tracer_B_per_s": 11089.0
+   },
+   {
+    "robots": 2,
+    "slam_B_per_s": 28040.0,
+    "tracer_B_per_s": 22178.0
+   },
+   {
+    "robots": 4,
+    "slam_B_per_s": 56080.0,
+    "tracer_B_per_s": 44356.0
+   },
+   {
+    "robots": 8,
+    "slam_B_per_s": 112160.0,
+    "tracer_B_per_s": 88712.0
+   },
+   {
+    "robots": 16,
+    "slam_B_per_s": 224320.0,
+    "tracer_B_per_s": 177424.0
+   }
+  ]
+ }
+}

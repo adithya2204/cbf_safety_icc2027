@@ -1,0 +1,1104 @@
+
+==================================================
+ CBF SMART TRACER (V35 - ODOM-SNAPPING)
+==================================================
+Enter EXPLORE safe distance (m) [e.g. 0.20]: Enter CBF gamma value [e.g. 1.0]: Enter Front Look-ahead distance (m) [e.g. 0.15]: Enter Tracing Standoff (m) [e.g. 0.20]: Enable Autonomous Frontier Exploration? (y/n) [y]: ==================================================
+
+[INFO] [1797334292.808739638] [lidar_cbf_smart_tracer]: Odom-Snapping Cartographer Online.
+[WARN] [1797334294.037972908] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.25] -> safe:[0.17,0.23]
+[WARN] [1797334294.538047258] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.22] -> safe:[0.14,0.15]
+[WARN] [1797334295.043137758] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.23] -> safe:[0.18,-0.34]
+[INFO] [1797334295.428378130] [lidar_cbf_smart_tracer]: Discovered unmapped surface! Aligning.
+[WARN] [1797334295.581034674] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,-1.02] -> safe:[0.10,-0.55]
+[WARN] [1797334296.083459321] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,-0.42] -> safe:[0.05,-0.42]
+[INFO] [1797334296.224941158] [lidar_cbf_smart_tracer]: Alignment Complete. Initiating Contour Trace.
+[WARN] [1797334296.234908642] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 0 | Path: 0.00m
+[WARN] [1797334296.782450746] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 3 | Path: 0.06m
+[WARN] [1797334297.283592409] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 3 | Path: 0.12m
+[WARN] [1797334297.829374548] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 5 | Path: 0.19m
+[WARN] [1797334298.334927082] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 6 | Path: 0.25m
+[WARN] [1797334298.879396812] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 9 | Path: 0.31m
+[WARN] [1797334299.384417401] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 13 | Path: 0.37m
+[WARN] [1797334299.934496447] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 14 | Path: 0.44m
+[WARN] [1797334300.439617331] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 15 | Path: 0.50m
+[WARN] [1797334300.982695244] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 16 | Path: 0.56m
+[WARN] [1797334301.534275455] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 17 | Path: 0.63m
+[WARN] [1797334302.034593652] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 18 | Path: 0.69m
+[WARN] [1797334302.583335065] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 19 | Path: 0.76m
+[WARN] [1797334303.084902854] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 19 | Path: 0.82m
+[WARN] [1797334303.631143617] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 20 | Path: 0.88m
+[WARN] [1797334304.133187535] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 22 | Path: 0.94m
+[WARN] [1797334304.633612895] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 26 | Path: 0.99m
+[WARN] [1797334305.183672177] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 28 | Path: 1.03m
+[WARN] [1797334305.684080500] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 28 | Path: 1.09m
+[WARN] [1797334306.234649355] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 28 | Path: 1.15m
+[WARN] [1797334306.784990784] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 29 | Path: 1.22m
+[WARN] [1797334307.332847119] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 29 | Path: 1.28m
+[WARN] [1797334307.880737231] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 30 | Path: 1.35m
+[WARN] [1797334308.383408812] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 31 | Path: 1.41m
+[WARN] [1797334308.935056924] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 33 | Path: 1.48m
+[WARN] [1797334309.484206535] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 33 | Path: 1.54m
+[WARN] [1797334310.034124480] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 35 | Path: 1.61m
+[WARN] [1797334310.534785428] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 36 | Path: 1.67m
+[WARN] [1797334311.035268766] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 37 | Path: 1.73m
+[WARN] [1797334311.535417140] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 40 | Path: 1.79m
+[WARN] [1797334312.078875988] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 45 | Path: 1.85m
+[WARN] [1797334312.582509140] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 46 | Path: 1.91m
+[WARN] [1797334313.132125896] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 47 | Path: 1.98m
+[WARN] [1797334313.632349695] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 47 | Path: 2.04m
+[WARN] [1797334314.133655660] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 48 | Path: 2.10m
+[WARN] [1797334314.686393915] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 49 | Path: 2.17m
+[WARN] [1797334315.230910705] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 50 | Path: 2.23m
+[WARN] [1797334315.734234521] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 50 | Path: 2.29m
+[WARN] [1797334316.282813367] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 51 | Path: 2.36m
+[WARN] [1797334316.784628182] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 53 | Path: 2.42m
+[WARN] [1797334317.284659866] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 54 | Path: 2.48m
+[WARN] [1797334317.829651395] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 59 | Path: 2.53m
+[WARN] [1797334318.332172265] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 0 | Vertices: 64 | Path: 2.59m
+[INFO] [1797334318.782637491] [lidar_cbf_smart_tracer]: Mapped Irregular PILLAR (66 vertices). Saved.
+[WARN] [1797334320.135480797] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.83] -> safe:[0.19,0.83]
+[WARN] [1797334320.637248961] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.73] -> safe:[0.18,0.74]
+[WARN] [1797334321.187162284] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.57] -> safe:[0.16,0.58]
+[WARN] [1797334321.687681021] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.41] -> safe:[0.16,0.43]
+[INFO] [1797334321.728579513] [lidar_cbf_smart_tracer]: Discovered unmapped surface! Aligning.
+[INFO] [1797334322.126046779] [lidar_cbf_smart_tracer]: Alignment Complete. Initiating Contour Trace.
+[WARN] [1797334322.135803152] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 0 | Path: 0.00m
+[WARN] [1797334322.682908010] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 5 | Path: 0.06m
+[WARN] [1797334323.182975968] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 8 | Path: 0.12m
+[WARN] [1797334323.729802251] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 11 | Path: 0.19m
+[WARN] [1797334324.232459042] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 14 | Path: 0.25m
+[WARN] [1797334324.782605844] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 17 | Path: 0.31m
+[WARN] [1797334325.285139171] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 21 | Path: 0.37m
+[WARN] [1797334325.828656230] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 25 | Path: 0.44m
+[WARN] [1797334326.332948723] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 28 | Path: 0.50m
+[WARN] [1797334326.880305097] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 32 | Path: 0.56m
+[WARN] [1797334327.388715016] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 35 | Path: 0.59m
+[WARN] [1797334327.935213593] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 37 | Path: 0.65m
+[WARN] [1797334328.483298632] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 38 | Path: 0.71m
+[WARN] [1797334328.983552937] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 41 | Path: 0.77m
+[WARN] [1797334329.540685996] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 44 | Path: 0.83m
+[WARN] [1797334330.083687884] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 46 | Path: 0.90m
+[WARN] [1797334330.589483171] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 49 | Path: 0.95m
+[WARN] [1797334331.132569448] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 53 | Path: 0.99m
+[WARN] [1797334331.682685948] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 56 | Path: 1.04m
+[WARN] [1797334332.187881492] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 56 | Path: 1.10m
+[WARN] [1797334332.688103554] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 59 | Path: 1.15m
+[WARN] [1797334333.231856532] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 62 | Path: 1.20m
+[WARN] [1797334333.735024835] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 64 | Path: 1.26m
+[WARN] [1797334334.235052413] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 68 | Path: 1.32m
+[WARN] [1797334334.788288300] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 71 | Path: 1.39m
+[WARN] [1797334335.334862241] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 74 | Path: 1.44m
+[WARN] [1797334335.885133886] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 78 | Path: 1.50m
+[WARN] [1797334336.390970224] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 81 | Path: 1.54m
+[WARN] [1797334336.939168367] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 85 | Path: 1.56m
+[WARN] [1797334337.443857981] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 88 | Path: 1.59m
+[WARN] [1797334337.991540254] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 89 | Path: 1.62m
+[WARN] [1797334338.539134525] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 89 | Path: 1.64m
+[WARN] [1797334339.041875583] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 91 | Path: 1.67m
+[WARN] [1797334339.585446223] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 94 | Path: 1.70m
+[WARN] [1797334340.094343910] [lidar_cbf_smart_tracer]: [TRAPPED] Objs: 1 | Vertices: 95 | Path: 1.71m
+[WARN] [1797334340.623313120] [lidar_cbf_smart_tracer]: [TRAPPED] Objs: 1 | Vertices: 98 | Path: 1.71m
+[WARN] [1797334341.142491310] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 102 | Path: 1.73m
+[WARN] [1797334341.643371031] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 105 | Path: 1.76m
+[WARN] [1797334342.145280882] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 106 | Path: 1.79m
+[WARN] [1797334342.686738353] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 107 | Path: 1.82m
+[WARN] [1797334343.194693575] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 109 | Path: 1.85m
+[WARN] [1797334343.745828584] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 111 | Path: 1.88m
+[WARN] [1797334344.284077849] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 113 | Path: 1.92m
+[WARN] [1797334344.795364385] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 114 | Path: 1.95m
+[WARN] [1797334345.338406687] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 115 | Path: 1.99m
+[WARN] [1797334345.841262184] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 118 | Path: 2.02m
+[WARN] [1797334346.388569653] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 122 | Path: 2.05m
+[WARN] [1797334346.936590362] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 124 | Path: 2.08m
+[WARN] [1797334347.441508155] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 126 | Path: 2.14m
+[WARN] [1797334347.989088271] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 129 | Path: 2.17m
+[WARN] [1797334348.533889182] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 132 | Path: 2.21m
+[WARN] [1797334349.035048102] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 138 | Path: 2.27m
+[WARN] [1797334349.582553438] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 138 | Path: 2.33m
+[WARN] [1797334350.087292414] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 139 | Path: 2.37m
+[WARN] [1797334350.633717527] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 142 | Path: 2.43m
+[WARN] [1797334351.136629539] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 146 | Path: 2.49m
+[WARN] [1797334351.684601911] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 150 | Path: 2.55m
+[WARN] [1797334352.238276543] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 153 | Path: 2.60m
+[WARN] [1797334352.787128692] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 155 | Path: 2.65m
+[WARN] [1797334353.335422082] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 156 | Path: 2.71m
+[WARN] [1797334353.836802258] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 159 | Path: 2.74m
+[WARN] [1797334354.338210933] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 162 | Path: 2.77m
+[WARN] [1797334354.883460025] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 165 | Path: 2.81m
+[WARN] [1797334355.388443385] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 166 | Path: 2.83m
+[WARN] [1797334355.940878070] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 168 | Path: 2.86m
+[WARN] [1797334356.489388494] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 172 | Path: 2.89m
+[WARN] [1797334356.993907316] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 176 | Path: 2.91m
+[WARN] [1797334357.538989572] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 177 | Path: 2.94m
+[WARN] [1797334358.084580328] [lidar_cbf_smart_tracer]: [TRAPPED] Objs: 1 | Vertices: 180 | Path: 2.95m
+[WARN] [1797334358.631867787] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 184 | Path: 2.98m
+[WARN] [1797334359.137893478] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 189 | Path: 3.00m
+[WARN] [1797334359.642351280] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 191 | Path: 3.04m
+[WARN] [1797334360.185945923] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 193 | Path: 3.09m
+[WARN] [1797334360.687553205] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 193 | Path: 3.11m
+[WARN] [1797334361.188307394] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 194 | Path: 3.14m
+[WARN] [1797334361.688893045] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 198 | Path: 3.16m
+[WARN] [1797334362.236538483] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 199 | Path: 3.21m
+[WARN] [1797334362.781186179] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 204 | Path: 3.25m
+[WARN] [1797334363.282793349] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 205 | Path: 3.31m
+[WARN] [1797334363.783108110] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 208 | Path: 3.37m
+[WARN] [1797334364.334748417] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 210 | Path: 3.43m
+[WARN] [1797334364.884819483] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 213 | Path: 3.50m
+[WARN] [1797334365.388727929] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 216 | Path: 3.54m
+[WARN] [1797334365.933238160] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 220 | Path: 3.58m
+[WARN] [1797334366.434653345] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 222 | Path: 3.62m
+[WARN] [1797334366.983213243] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 224 | Path: 3.69m
+[WARN] [1797334367.488821780] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 227 | Path: 3.73m
+[WARN] [1797334367.989641520] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 229 | Path: 3.77m
+[WARN] [1797334368.536597934] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 235 | Path: 3.83m
+[WARN] [1797334369.084467626] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 237 | Path: 3.89m
+[WARN] [1797334369.585470124] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 239 | Path: 3.95m
+[WARN] [1797334370.132747926] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 242 | Path: 4.00m
+[WARN] [1797334370.634501219] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 247 | Path: 4.04m
+[WARN] [1797334371.137040087] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 250 | Path: 4.10m
+[WARN] [1797334371.681324110] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 252 | Path: 4.16m
+[WARN] [1797334372.185206236] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 255 | Path: 4.21m
+[WARN] [1797334372.737472500] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 259 | Path: 4.27m
+[WARN] [1797334373.284474614] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 263 | Path: 4.34m
+[WARN] [1797334373.830367969] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 267 | Path: 4.39m
+[WARN] [1797334374.333838075] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 270 | Path: 4.43m
+[WARN] [1797334374.891011264] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 271 | Path: 4.49m
+[WARN] [1797334375.434573432] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 273 | Path: 4.55m
+[WARN] [1797334375.937976111] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 277 | Path: 4.58m
+[WARN] [1797334376.494841706] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 281 | Path: 4.64m
+[WARN] [1797334377.033617261] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 282 | Path: 4.70m
+[WARN] [1797334377.535212902] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 284 | Path: 4.75m
+[WARN] [1797334378.084329328] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 287 | Path: 4.81m
+[WARN] [1797334378.588889302] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 289 | Path: 4.86m
+[WARN] [1797334379.133793226] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 294 | Path: 4.91m
+[WARN] [1797334379.635180328] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 297 | Path: 4.97m
+[WARN] [1797334380.183209160] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 300 | Path: 5.04m
+[WARN] [1797334380.733848344] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 303 | Path: 5.10m
+[WARN] [1797334381.237151130] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 306 | Path: 5.14m
+[WARN] [1797334381.783327275] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 311 | Path: 5.19m
+[WARN] [1797334382.286742246] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 313 | Path: 5.24m
+[WARN] [1797334382.788781957] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 315 | Path: 5.30m
+[WARN] [1797334383.289640946] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 318 | Path: 5.32m
+[WARN] [1797334383.830536366] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 321 | Path: 5.37m
+[WARN] [1797334384.338257040] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 322 | Path: 5.39m
+[WARN] [1797334384.887249517] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 323 | Path: 5.42m
+[WARN] [1797334385.390240022] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 327 | Path: 5.45m
+[WARN] [1797334385.893947602] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 331 | Path: 5.47m
+[WARN] [1797334386.440802022] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 334 | Path: 5.50m
+[WARN] [1797334386.987016811] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 335 | Path: 5.53m
+[WARN] [1797334387.531994489] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 337 | Path: 5.55m
+[WARN] [1797334388.040359364] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 338 | Path: 5.58m
+[WARN] [1797334388.588884467] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 342 | Path: 5.61m
+[WARN] [1797334389.126212642] [lidar_cbf_smart_tracer]: [TRAPPED] Objs: 1 | Vertices: 345 | Path: 5.62m
+[WARN] [1797334389.699487952] [lidar_cbf_smart_tracer]: [TRAPPED] Objs: 1 | Vertices: 346 | Path: 5.62m
+[WARN] [1797334390.238454942] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 349 | Path: 5.65m
+[WARN] [1797334390.740230111] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 352 | Path: 5.73m
+[WARN] [1797334391.285227841] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 356 | Path: 5.76m
+[WARN] [1797334391.829875312] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 361 | Path: 5.81m
+[WARN] [1797334392.333519109] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 364 | Path: 5.87m
+[WARN] [1797334392.835264517] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 367 | Path: 5.90m
+[WARN] [1797334393.337680981] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 370 | Path: 5.93m
+[WARN] [1797334393.885143728] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 372 | Path: 5.98m
+[WARN] [1797334394.433168290] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 374 | Path: 6.04m
+[WARN] [1797334394.940357364] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 376 | Path: 6.09m
+[WARN] [1797334395.491460685] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 381 | Path: 6.12m
+[WARN] [1797334396.033590467] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 383 | Path: 6.17m
+[WARN] [1797334396.583755472] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 384 | Path: 6.22m
+[WARN] [1797334397.085427637] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 387 | Path: 6.28m
+[WARN] [1797334397.590079746] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 390 | Path: 6.33m
+[WARN] [1797334398.139921750] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 394 | Path: 6.36m
+[WARN] [1797334398.684253956] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 399 | Path: 6.41m
+[WARN] [1797334399.184612952] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 400 | Path: 6.44m
+[WARN] [1797334399.733926510] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 402 | Path: 6.51m
+[WARN] [1797334400.238309155] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 406 | Path: 6.55m
+[WARN] [1797334400.738674687] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 411 | Path: 6.58m
+[WARN] [1797334401.286442596] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 412 | Path: 6.62m
+[WARN] [1797334401.831367430] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 413 | Path: 6.66m
+[WARN] [1797334402.340294795] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 415 | Path: 6.72m
+[WARN] [1797334402.888553814] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 421 | Path: 6.74m
+[WARN] [1797334403.434893869] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 424 | Path: 6.77m
+[WARN] [1797334403.940138918] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 425 | Path: 6.80m
+[WARN] [1797334404.443213819] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 427 | Path: 6.82m
+[WARN] [1797334404.991074262] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 432 | Path: 6.85m
+[WARN] [1797334405.493245365] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 435 | Path: 6.88m
+[WARN] [1797334405.995352728] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 436 | Path: 6.90m
+[WARN] [1797334406.539451651] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 437 | Path: 6.93m
+[WARN] [1797334407.093208334] [lidar_cbf_smart_tracer]: [TRAPPED] Objs: 1 | Vertices: 439 | Path: 6.93m
+[WARN] [1797334407.605531141] [lidar_cbf_smart_tracer]: [TRAPPED] Objs: 1 | Vertices: 443 | Path: 6.93m
+[WARN] [1797334408.137657321] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 448 | Path: 6.96m
+[WARN] [1797334408.642173478] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 451 | Path: 6.99m
+[WARN] [1797334409.185326529] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 453 | Path: 7.03m
+[WARN] [1797334409.732816598] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 453 | Path: 7.05m
+[WARN] [1797334410.241793958] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 455 | Path: 7.10m
+[WARN] [1797334410.792077805] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 458 | Path: 7.13m
+[WARN] [1797334411.333607317] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 462 | Path: 7.17m
+[WARN] [1797334411.880079940] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 464 | Path: 7.20m
+[WARN] [1797334412.383010132] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 465 | Path: 7.26m
+[WARN] [1797334412.887899546] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 468 | Path: 7.31m
+[WARN] [1797334413.388321477] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 472 | Path: 7.35m
+[WARN] [1797334413.936012266] [lidar_cbf_smart_tracer]: [CBF_TRACKING] Objs: 1 | Vertices: 476 | Path: 7.39m
+[WARN] [1797334414.485211425] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 478 | Path: 7.43m
+[WARN] [1797334415.034272102] [lidar_cbf_smart_tracer]: [TRACKING] Objs: 1 | Vertices: 480 | Path: 7.48m
+[WARN] [1797334415.390381551] [lidar_cbf_smart_tracer]: 
+**************************************************
+ BOUNDARY CLOSED (481 pts). Sweeping...
+**************************************************
+[WARN] [1797334415.438598020] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.62] -> safe:[0.07,0.15]
+[WARN] [1797334415.988270030] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.57] -> safe:[0.06,0.57]
+[WARN] [1797334416.537274021] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.28] -> safe:[0.11,0.28]
+[INFO] [1797334417.378939471] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.426145662] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334417.433968829] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.18,0.34]
+[INFO] [1797334417.477368019] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.527626414] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.577327087] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.628477500] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.677816543] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.728037438] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.778178795] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.824378449] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.874230288] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.928582202] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334417.976968763] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.027545528] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.075343607] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.127616113] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.177113638] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.227985958] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.277555909] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.327803451] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.376972364] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.429185037] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.478853135] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.526860141] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.577151517] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.630229301] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.677656918] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.726379127] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.776288114] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.825735009] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.874932903] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334418.925949909] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334418.938718318] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.53] -> safe:[0.12,0.55]
+[INFO] [1797334418.976577470] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334419.631970730] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334419.676022587] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334419.726838611] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334419.776572858] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334419.828896901] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334419.875372536] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334419.926388912] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334419.976837584] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.026847646] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.076237614] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.126395379] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.176605811] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.226643872] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.277140155] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.326742939] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.377529130] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.425861505] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334420.440051433] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.00] -> safe:[0.08,0.60]
+[INFO] [1797334420.476987752] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.527444869] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.577227171] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.628114732] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.677134089] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.727359317] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.776853619] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.824891717] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.873978537] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.927170210] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334420.977215419] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.027335684] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.075648819] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.127046473] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.177114053] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.228234484] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.277839508] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334421.288086639] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.10,0.65]
+[INFO] [1797334421.326724273] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.377320186] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.428222636] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.477111142] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.528113999] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.576387338] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.627134547] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.678355942] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.727162651] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.776111823] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.824417625] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.875241019] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.925839080] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334421.977078401] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334422.028776110] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334422.076449301] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334422.126988436] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334422.176861275] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334422.226796336] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334423.488375122] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.68] -> safe:[0.12,0.40]
+[WARN] [1797334424.038003886] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.99] -> safe:[0.07,-0.96]
+[WARN] [1797334424.586425278] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.72] -> safe:[0.08,-0.71]
+[WARN] [1797334425.087108406] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.33] -> safe:[0.12,-0.36]
+[INFO] [1797334425.277183667] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.327659839] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.377030326] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.427187924] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.474421280] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.528455675] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.576883495] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.626518611] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.677267339] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.727450067] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.777249350] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.824401836] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.874818582] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.927568662] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334425.977581130] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.027565450] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.077700919] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.125958498] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.177266799] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.226047879] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.277215014] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.327520963] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.376468524] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.428189918] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.477516701] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.528977725] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.577438378] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.628419143] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.679312556] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.727740728] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.777125733] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.824962164] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.874871428] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.926871804] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334426.975040661] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.027011500] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.075849894] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.126845436] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.177133700] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.226839002] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.277154581] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.327297012] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.376234258] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.427005615] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.476416472] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.527667144] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.578374798] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.626684321] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.677023382] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.726104091] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.776855652] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.825130823] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.876264551] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.926700223] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334427.976744061] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334428.028218011] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334431.082906468] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.48] -> safe:[0.18,-0.46]
+[WARN] [1797334431.589447370] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.45] -> safe:[0.20,-0.11]
+[WARN] [1797334432.139930536] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.38] -> safe:[0.19,0.23]
+[INFO] [1797334432.475739939] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.528867259] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.577825597] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.627703028] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.674875662] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.727216500] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.775649727] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.824881862] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.873904607] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.926985575] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334432.977579562] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.026442122] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.074367256] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.128604595] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.177375563] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.226531345] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.277559498] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.327737762] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.376578230] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.427890346] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.477735610] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.524789411] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.577217212] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.627308773] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.676696722] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.726277579] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.776056287] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.823996718] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.875851648] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.926413357] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334433.977289343] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.026340959] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.078880649] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.126424747] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.175490418] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.226773497] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.277881502] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.328566821] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.377179400] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.427209349] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.480035465] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.526643988] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.575981289] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334434.626414998] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334438.338234657] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.54] -> safe:[0.18,0.54]
+[WARN] [1797334438.883829891] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.42] -> safe:[0.16,0.43]
+[WARN] [1797334439.385683751] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.05] -> safe:[0.19,1.05]
+[INFO] [1797334439.727520152] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334439.777774749] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334439.824480919] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334439.875325831] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334439.925810669] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334439.978126804] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.027470289] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.075340219] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.128079669] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.177122432] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.227141511] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.276775311] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.327572797] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.377901339] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.426678602] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.476911458] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.526758055] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.576985560] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.627857972] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.677894421] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.727432684] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.777230466] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.824358841] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.874231808] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.926406665] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334440.977951780] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.028579081] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.078613345] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.127138978] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.177349501] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.226975913] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.277243380] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.326807792] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.377248981] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.425876430] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.478094916] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.526508087] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.574836554] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.628142985] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.677658693] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.726646012] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.776868072] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.824918187] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.874322710] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.927708751] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334441.977069682] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.026950223] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.077170542] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.125163565] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.176112995] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.224935777] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.276184559] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.327807397] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.376658105] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.427182479] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334442.477013243] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334443.733234794] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.53] -> safe:[0.18,-0.53]
+[WARN] [1797334444.236909151] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.43] -> safe:[0.13,-0.10]
+[WARN] [1797334444.787297733] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.45] -> safe:[0.08,0.43]
+[WARN] [1797334445.339017538] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.51] -> safe:[0.06,-0.30]
+[WARN] [1797334445.884201712] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.44] -> safe:[0.05,0.40]
+[WARN] [1797334446.386249882] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.28] -> safe:[0.05,0.10]
+[WARN] [1797334446.890763034] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.57] -> safe:[0.05,0.60]
+[INFO] [1797334446.925141148] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334446.976365615] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.026955489] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.075404993] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.125687645] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.177426168] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.226219450] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.276136028] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.324893494] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.375847036] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.426826706] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.475125692] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.526075659] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.577429792] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.626853444] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.676300763] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.726891971] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.777001641] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.823935608] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.874778316] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334447.925379301] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334447.933974876] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.08,0.70]
+[INFO] [1797334447.976540842] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.027854587] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.076192054] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.123740095] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.177076192] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.224911640] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.276684144] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.327098055] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.377406707] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.425787859] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334448.439189471] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.62] -> safe:[0.06,0.55]
+[INFO] [1797334448.477347048] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.528465571] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.575675704] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.626330949] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.675932231] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.726688272] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.777651183] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.824899427] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.873891764] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.926105750] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334448.975716569] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334448.984477106] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.05,0.58]
+[INFO] [1797334449.026314610] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.078628410] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.129450025] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.176023584] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.226837107] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.276284185] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.329258300] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.377144544] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.426775641] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.476912830] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334449.490178719] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.10,0.29]
+[INFO] [1797334449.530917982] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.577456430] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.624528785] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.676908345] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.729252275] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.776104519] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.824800634] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.874748768] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.933766328] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334449.976794887] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.025975501] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334450.040373651] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.10,0.29]
+[INFO] [1797334450.078044913] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.133036102] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.176660031] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.225847461] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.277360428] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.332220839] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.376402324] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.426151587] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.475681887] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.533540540] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.575791395] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.627176510] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.677370236] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.725911610] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.776286651] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.825168803] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.874339269] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334450.927797273] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334453.984985072] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.56] -> safe:[0.18,0.56]
+[WARN] [1797334454.487469386] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.44] -> safe:[0.16,0.45]
+[WARN] [1797334455.036808554] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.05] -> safe:[0.18,1.05]
+[INFO] [1797334455.578121684] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334455.589028259] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.03] -> safe:[0.18,1.03]
+[INFO] [1797334455.627851836] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334455.677446006] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334455.725291287] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334455.778095643] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334455.824262054] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334455.874913335] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334455.926456098] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334455.978326638] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.027985994] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.077960404] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.127770593] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.179171060] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.229065674] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.277724233] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.326029181] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.378869851] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.425945132] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.474341561] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.528687861] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.576155198] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.627047238] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.677260649] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.725413560] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.777360582] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.824385271] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.874861126] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.926972000] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334456.975972559] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.027610710] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.077531047] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.126041254] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.175523831] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.225296853] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.278527042] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.327555138] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.377291049] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.427058737] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.477462778] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.527189355] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.577088618] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.627147732] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.677348588] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.726493035] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.776740631] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.825620209] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.874393934] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334457.928329438] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334459.383844738] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.43] -> safe:[0.18,-0.43]
+[WARN] [1797334459.885334067] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.38] -> safe:[0.14,-0.39]
+[WARN] [1797334460.387075377] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.21] -> safe:[0.12,-0.23]
+[WARN] [1797334460.888859446] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.14] -> safe:[0.12,-0.10]
+[INFO] [1797334461.374906569] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334461.391116237] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.10] -> safe:[0.13,-0.97]
+[INFO] [1797334461.425191109] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.476317742] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.526836060] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.574904693] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.627875011] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.676649292] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.726157647] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.774538779] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.825036875] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.873967952] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.927698752] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334461.974563810] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.026443221] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.078062150] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.125907727] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.174389156] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.226494604] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.276710959] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.327306202] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.375084983] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.427363320] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.476063452] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.527600530] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.575928940] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.626801221] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.677242483] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.727043764] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.775263934] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.824263640] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.873959866] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.925558739] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334462.975955761] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.026254653] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.077089841] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.127219844] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.174324051] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.226563795] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.276678890] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.326332597] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.374747063] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.427051585] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.476449921] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.526812850] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.574820205] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.625863689] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.675808822] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334463.726641473] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334464.590980191] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.21] -> safe:[0.19,-0.22]
+[INFO] [1797334465.825036856] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334465.874708989] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334465.928747066] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334465.977746328] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.027306312] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.076462167] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.127434985] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.177981154] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.226463120] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.277268160] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.326938200] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.377600129] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.426711020] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.474681430] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.528048822] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.576713751] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.627384883] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.678609109] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.726565593] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.777467392] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.824261710] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.874962879] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.926884938] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334466.977201977] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334467.027330869] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334467.077883391] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334467.127070597] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334467.175991563] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334472.035844711] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.48] -> safe:[0.19,-0.46]
+[WARN] [1797334472.537753051] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.44] -> safe:[0.17,-0.36]
+[WARN] [1797334473.040693761] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.32] -> safe:[0.20,-0.10]
+[INFO] [1797334473.427310429] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.474481505] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.526712915] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.575920251] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.625853753] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.676489644] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.726756795] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.778011798] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.823955596] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.874665636] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.926451527] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334473.976744437] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.025909124] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.076160275] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.124646722] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.176836761] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.225060986] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.276137322] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.326523694] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.376899956] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.425401495] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.476187479] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.527257741] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.577025040] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.624863338] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.677383748] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.726491214] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.777297475] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.824660033] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.873874480] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.927525112] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334474.975494929] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.024000543] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.077557101] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.126257547] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.176256198] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.224063015] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.277515943] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.327008260] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.375661911] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.425347617] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.476436804] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.526046084] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.576205513] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.624322682] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.676790536] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.725731205] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334475.776076744] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334476.486829425] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.70] -> safe:[0.12,0.70]
+[INFO] [1797334476.626469098] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334476.678675323] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334476.727348010] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334476.776969846] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334476.824467700] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334476.875212924] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334476.927363038] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334476.979032966] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.024432709] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.077104989] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.125362750] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.178834253] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.228948366] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.277063905] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.327118667] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.376998298] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.430167597] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.477148544] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.526916435] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.577121696] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.630495069] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.676898664] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.726771592] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.776446687] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.828276411] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.875026117] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.927826286] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334477.978334677] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.032068457] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.076429663] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.127693184] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.179629445] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334478.192032186] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.90] -> safe:[0.12,0.84]
+[INFO] [1797334478.233208707] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.277634801] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.327847563] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.376184305] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.430666271] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.477516699] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.525277497] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.577687147] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.636555150] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.677480559] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.728264895] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334478.737955340] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.12,0.52]
+[INFO] [1797334478.777245101] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.831129047] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.875367716] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.930374292] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334478.977687350] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.037416464] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.077326132] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.126856671] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.176468784] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.237859472] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.275199881] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.326841198] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.378547682] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.437897721] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.476447723] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.527015095] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.578850486] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.637441267] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.677060231] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.727312233] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.776419310] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.834275034] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.875458943] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.927192464] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334479.977973688] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.030263783] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.077010730] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.127157417] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.176589474] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.228480939] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.276623201] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.326503258] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.377241631] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334480.427667318] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334481.288018871] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.22] -> safe:[0.12,0.74]
+[WARN] [1797334481.833395449] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.69] -> safe:[0.06,0.68]
+[WARN] [1797334482.336590969] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.34] -> safe:[0.07,0.37]
+[WARN] [1797334482.838899877] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.26] -> safe:[0.14,0.97]
+[INFO] [1797334483.077440164] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.126518518] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.176900631] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.227440114] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.278029634] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.327725525] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.376725842] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.427362196] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.476793123] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.527453533] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.575906571] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.626868147] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.673851927] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.727574170] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.775603986] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.824259525] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.874575472] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.927417492] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334483.976763124] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.026190885] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.075424757] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.125333518] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.176317020] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.226157392] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.276546616] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.327062044] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.376406323] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.425260047] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.477580957] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.526629977] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.577006368] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.626810592] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.676465131] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.725946040] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.776944171] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.823944192] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.874440119] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.926367751] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334484.975443308] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334485.028031940] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334485.075684367] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334485.126636851] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334485.176841593] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334485.228655502] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334486.138421664] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.63] -> safe:[0.12,0.63]
+[INFO] [1797334486.278609095] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.327682726] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.379394209] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.427885378] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.477103028] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.527170455] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.575356938] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.627918070] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.678166812] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.728898981] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.777839705] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.824688743] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.875483708] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.927009117] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334486.976428786] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.028507102] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.077446548] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.127126513] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.177005903] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.225006386] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.275324721] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.328605556] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.377516540] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.428093004] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.476592876] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.526852322] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.577316713] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.628529344] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.675103309] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.727618848] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.777599905] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.824533517] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334487.835505333] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.88] -> safe:[0.12,0.84]
+[INFO] [1797334487.875229352] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.927921965] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334487.975709948] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.029431932] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.079126489] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.127474213] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.177563584] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.228694605] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.275981847] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.327542737] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334488.336459719] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.11,0.61]
+[INFO] [1797334488.377399387] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.426923907] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.475182705] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.528283874] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.576937097] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.624613062] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.674758156] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.726732491] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.777549382] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.825258605] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.874484885] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.927973757] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334488.977118462] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.026460723] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.076170650] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.128032948] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.176933450] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.227046192] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.274448193] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.327391528] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.376636808] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.427693902] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.474752477] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.526812738] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.577557832] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.627754223] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.674964502] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.727761448] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.776765209] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334489.825017711] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334490.884426446] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.77] -> safe:[0.08,0.75]
+[WARN] [1797334491.387192035] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.55] -> safe:[0.08,0.55]
+[WARN] [1797334491.889334420] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.29] -> safe:[0.10,0.51]
+[WARN] [1797334492.396447341] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.18] -> safe:[0.14,0.65]
+[INFO] [1797334492.476171066] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.525638474] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.576746939] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.626016773] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.676232608] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.726543573] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.776866611] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.824105131] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.874241354] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.924830800] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334492.975912691] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.028999248] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.077468749] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.126743695] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.176926603] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.226767808] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.277928402] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.325922496] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.376965794] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.425774962] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.478674852] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.526720557] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.574006503] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.626548356] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.677255339] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.726217673] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.777000564] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.824505935] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.874496992] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.926894457] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334493.977217328] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.026450348] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.080538109] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.126508702] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.177505130] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.227010353] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.282806355] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.326350634] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.377727820] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.426806229] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.479478860] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.527673583] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.576468344] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[INFO] [1797334494.627547160] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to PILLAR.
+[WARN] [1797334495.537975090] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.63] -> safe:[0.08,0.64]
+[INFO] [1797334495.727164020] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334495.776373929] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334495.824830263] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334495.875866468] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334495.924842173] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334495.977905193] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.026750620] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.077097362] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.130129234] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.178690957] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.226913273] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.279556496] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.328552146] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.377232962] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.428309352] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.477640668] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.526709613] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.578271263] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.627534671] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.674823191] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.726584748] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.779037878] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.824572639] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.874332399] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.927996882] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334496.978162976] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.027074532] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.077785367] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.127925072] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.179798276] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.227602648] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334497.239828500] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.88] -> safe:[0.12,0.85]
+[INFO] [1797334497.276428964] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.328179039] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.377173299] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.424166967] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.477188413] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.526439766] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.581492563] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.628416323] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.676882121] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.726986548] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.777546771] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[WARN] [1797334497.786193771] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.10,0.70] -> safe:[0.10,0.66]
+[INFO] [1797334497.824561994] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.874537051] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.925234552] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334497.977540628] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.028219943] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.075953093] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.126989834] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.177040650] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.227325299] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.277192189] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.327621376] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.377091543] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.426951656] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.477206305] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.527233454] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.577022881] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.628758234] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.678078735] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.726675532] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.777146163] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.824460868] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.874261239] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.926745462] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334498.976620926] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334499.027395076] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.
+[INFO] [1797334499.076486928] [lidar_cbf_smart_tracer]: Odom Drift Caught! Snapped to BOUNDARY.

@@ -1,0 +1,7 @@
+tracer_file: /home/adithya/icc2027_nodes/v59_smart_tracer.py
+tracer_sha256: f31d76ac0556f2df
+answers: [0.20,1.0,0.15,0.20,300,y]
+use_sim_time: true
+rdp_epsilon: node default
+started: 2026-12-15T02:29:44+05:30
+host: Adi

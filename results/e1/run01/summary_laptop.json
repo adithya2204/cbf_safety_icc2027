@@ -1,0 +1,91 @@
+{
+ "label": "laptop",
+ "host": "Adi",
+ "topics": {
+  "/map": {
+   "msgs": 250,
+   "bytes": 2650060,
+   "bytes_per_s": 10600.29272972763,
+   "hz": 0.9960049544924189
+  },
+  "/map_updates": {
+   "msgs": 0,
+   "bytes": 0,
+   "bytes_per_s": null,
+   "hz": null
+  },
+  "/submap_list": {
+   "msgs": 799,
+   "bytes": 280608,
+   "bytes_per_s": 1118.8666539660492,
+   "hz": 3.1818607803943837
+  },
+  "/cbf_map_markers": {
+   "msgs": 2,
+   "bytes": 18904,
+   "bytes_per_s": 164.50394965925105,
+   "hz": 0.00870207097224138
+  },
+  "/scan": {
+   "msgs": 1183,
+   "bytes": 3482752,
+   "bytes_per_s": 13953.528893648565,
+   "hz": 4.735643293663346
+  }
+ },
+ "processes": {
+  "slam": {
+   "cpu_percent": {
+    "n": 500,
+    "mean": 5.6862,
+    "min": 0.0,
+    "p50": 2.0,
+    "p95": 15.0,
+    "max": 29.1
+   },
+   "rss_mb": {
+    "n": 500,
+    "mean": 39.3672,
+    "min": 31.7,
+    "p50": 36.8,
+    "p95": 54.4,
+    "max": 54.6
+   }
+  },
+  "rviz": {
+   "cpu_percent": {
+    "n": 250,
+    "mean": 9.6392,
+    "min": 0.0,
+    "p50": 9.5,
+    "p95": 13.0,
+    "max": 18.0
+   },
+   "rss_mb": {
+    "n": 250,
+    "mean": 196.72239999999996,
+    "min": 184.3,
+    "p50": 196.1,
+    "p95": 200.6,
+    "max": 200.8
+   }
+  }
+ },
+ "files": {
+  "/map": {
+   "cdr_bytes": 15944,
+   "grid": {
+    "width": 132,
+    "height": 120,
+    "resolution": 0.05000000074505806,
+    "cells": 15840,
+    "known_cells": 6216,
+    "occupied_cells": 1015
+   }
+  },
+  "/cbf_map_markers": {
+   "cdr_bytes": 16688,
+   "markers": 3
+  }
+ }
+}

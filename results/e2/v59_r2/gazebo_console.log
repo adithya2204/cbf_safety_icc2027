@@ -1,0 +1,30 @@
+[INFO] [launch]: All log files can be found below /home/adithya/.ros/log/2026-12-15-13-40-34-401890-Adi-6805
+[INFO] [launch]: Default logging verbosity is set to INFO
+urdf_file_name : turtlebot3_burger.urdf
+urdf_file_name : turtlebot3_burger.urdf
+[INFO] [gzserver-1]: process started with pid [6807]
+[INFO] [gzclient-2]: process started with pid [6809]
+[INFO] [robot_state_publisher-3]: process started with pid [6811]
+[INFO] [spawn_entity.py-4]: process started with pid [6813]
+[robot_state_publisher-3] [INFO] [1797322235.552482377] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-3] [INFO] [1797322235.552581442] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-3] [INFO] [1797322235.552586763] [robot_state_publisher]: got segment base_scan
+[robot_state_publisher-3] [INFO] [1797322235.552589691] [robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-3] [INFO] [1797322235.552592741] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-3] [INFO] [1797322235.552595478] [robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-3] [INFO] [1797322235.552598229] [robot_state_publisher]: got segment wheel_right_link
+[spawn_entity.py-4] [INFO] [1797322235.828453992] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-4] [INFO] [1797322235.828665198] [spawn_entity]: Loading entity XML from file /home/adithya/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
+[spawn_entity.py-4] [INFO] [1797322235.829199846] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-4] [INFO] [1797322235.829341015] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-4] [INFO] [1797322236.332622188] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1797322236.519177706] [turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-4] [INFO] [1797322236.564615484] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [burger]
+[gzserver-1] [INFO] [1797322236.678231290] [turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1797322236.678269145] [turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1797322236.678985069] [turtlebot3_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1797322236.680400395] [turtlebot3_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1797322236.681897189] [turtlebot3_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1797322236.688212957] [turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1797322236.688240803] [turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[INFO] [spawn_entity.py-4]: process has finished cleanly [pid 6813]

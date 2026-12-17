@@ -1,0 +1,6 @@
+tracer_file: /home/adithya/icc2027_nodes/v59_smart_tracer.py
+tracer_sha256: ff21a3c2d9b24f39
+answers: [0.20,1.0,0.15,0.20,300,y]
+use_sim_time: true
+started: 2026-12-15T02:04:32+05:30
+host: Adi

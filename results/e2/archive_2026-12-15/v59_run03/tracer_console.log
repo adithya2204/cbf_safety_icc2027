@@ -1,0 +1,593 @@
+
+====================================================
+  CBF SMART TRACER  V56 — SMOOTH WALLS, REAL-WORLD READY
+====================================================
+Explore safe distance  (m) [0.20]: CBF gamma                  [1.0]:  Front look-ahead       (m) [0.15]: Tracing standoff       (m) [0.20]: Min mapping orbit     (deg)[300]:  Autonomous frontier exploration? (y/n) [y]: ====================================================
+
+[INFO] [1797285472.954061046] [lidar_cbf_smart_tracer]: V56 online.
+[INFO] [1797285472.954330447] [lidar_cbf_smart_tracer]: V59 outline fixes: gap_wrap=True smooth_zeros=True rdp_epsilon=0.100 m frame_locked=True (False, False, 0.150, False = V58).
+[INFO] [1797285473.702163370] [lidar_cbf_smart_tracer]: All inner clusters mapped. Engaging Endgame Snap Lock. Raising RELIABLE_COUNT to 5.
+[INFO] [1797285473.702418149] [lidar_cbf_smart_tracer]: Stability check 1/3 (delta=0, total=0)
+[WARN] [1797285475.509098004] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.62] safe:[0.18,0.00]
+[WARN] [1797285476.009902524] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.60] safe:[0.15,-0.22]
+[WARN] [1797285476.517595926] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.22] safe:[0.14,0.24]
+[WARN] [1797285477.112646708] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.25] safe:[0.15,0.29]
+[WARN] [1797285477.614570038] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.15] safe:[0.16,0.17]
+[WARN] [1797285478.115665622] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.08] safe:[0.14,0.10]
+[WARN] [1797285478.714829464] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.03] safe:[0.17,0.10]
+[INFO] [1797285479.724558483] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[WARN] [1797285479.725626211] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.20,-2.72] safe:[0.20,-0.15]
+[INFO] [1797285480.310934621] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285480.312139181] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:0 P:0.00m Rel:127pts
+[WARN] [1797285480.812622445] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:3 P:0.05m Rel:133pts
+[WARN] [1797285481.320014682] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:4 P:0.11m Rel:138pts
+[WARN] [1797285481.916620858] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:7 P:0.19m Rel:139pts
+[WARN] [1797285482.523181091] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:10 P:0.26m Rel:141pts
+[WARN] [1797285483.117782860] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:11 P:0.33m Rel:141pts
+[WARN] [1797285483.619158657] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:13 P:0.40m Rel:146pts
+[WARN] [1797285484.215213382] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:16 P:0.46m Rel:160pts
+[WARN] [1797285484.719572451] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:18 P:0.52m Rel:166pts
+[WARN] [1797285485.221433389] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:20 P:0.59m Rel:167pts
+[WARN] [1797285485.722007256] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:22 P:0.65m Rel:170pts
+[WARN] [1797285486.223944050] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:24 P:0.71m Rel:168pts
+[WARN] [1797285486.820609548] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:25 P:0.77m Rel:170pts
+[WARN] [1797285487.328756601] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:28 P:0.83m Rel:171pts
+[WARN] [1797285487.928687690] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:31 P:0.91m Rel:177pts
+[WARN] [1797285488.533316624] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:34 P:0.98m Rel:180pts
+[WARN] [1797285489.127025922] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:34 P:1.05m Rel:182pts
+[WARN] [1797285489.725485113] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:36 P:1.12m Rel:184pts
+[WARN] [1797285490.227107314] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:38 P:1.19m Rel:188pts
+[WARN] [1797285490.731807364] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:40 P:1.24m Rel:194pts
+[WARN] [1797285491.328281759] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:41 P:1.31m Rel:196pts
+[WARN] [1797285491.829197618] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:41 P:1.38m Rel:198pts
+[WARN] [1797285492.335086040] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:44 P:1.43m Rel:203pts
+[WARN] [1797285492.936032001] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:46 P:1.51m Rel:205pts
+[WARN] [1797285493.533360057] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:48 P:1.58m Rel:208pts
+[WARN] [1797285494.134299702] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:51 P:1.65m Rel:210pts
+[WARN] [1797285494.637284656] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:52 P:1.72m Rel:211pts
+[WARN] [1797285495.233017304] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:54 P:1.78m Rel:212pts
+[WARN] [1797285495.734617009] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:56 P:1.84m Rel:214pts
+[WARN] [1797285496.333803601] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:59 P:1.91m Rel:216pts
+[WARN] [1797285496.834586092] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:60 P:1.97m Rel:217pts
+[WARN] [1797285497.338478412] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:61 P:2.03m Rel:219pts
+[WARN] [1797285497.937771987] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:63 P:2.11m Rel:220pts
+[WARN] [1797285498.438746700] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:64 P:2.17m Rel:221pts
+[WARN] [1797285498.941167226] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:66 P:2.23m Rel:221pts
+[WARN] [1797285499.442578867] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:67 P:2.29m Rel:221pts
+[WARN] [1797285499.942602149] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:68 P:2.35m Rel:221pts
+[WARN] [1797285500.547346191] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:69 P:2.42m Rel:223pts
+[WARN] [1797285501.141477002] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:72 P:2.49m Rel:224pts
+[WARN] [1797285501.641660406] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:72 P:2.55m Rel:224pts
+[WARN] [1797285502.143050883] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:74 P:2.61m Rel:224pts
+[WARN] [1797285502.645225241] [lidar_cbf_smart_tracer]: [TRACKING] Objs:0 V:75 P:2.67m Rel:225pts
+[INFO] [1797285502.842896348] [lidar_cbf_smart_tracer]: Pillar #1 (75v r=0.17m).
+[WARN] [1797285505.149112177] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.06] safe:[0.17,-0.10]
+[WARN] [1797285505.749541899] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.01] safe:[0.12,0.00]
+[WARN] [1797285506.250365649] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.04] safe:[0.05,-0.60]
+[WARN] [1797285506.751883697] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.45] safe:[0.18,-0.60]
+[INFO] [1797285507.149399297] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[WARN] [1797285507.347967863] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,-0.86] safe:[0.08,-0.70]
+[INFO] [1797285507.547381328] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285507.548866388] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:0 P:0.00m Rel:224pts
+[WARN] [1797285508.049945913] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:4 P:0.05m Rel:225pts
+[WARN] [1797285508.556271571] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:6 P:0.11m Rel:225pts
+[WARN] [1797285509.155970265] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:7 P:0.19m Rel:224pts
+[WARN] [1797285509.753320064] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:9 P:0.26m Rel:224pts
+[WARN] [1797285510.253372737] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:10 P:0.32m Rel:226pts
+[WARN] [1797285510.758044544] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:12 P:0.38m Rel:226pts
+[WARN] [1797285511.359569300] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:15 P:0.45m Rel:227pts
+[WARN] [1797285511.962135137] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:17 P:0.52m Rel:228pts
+[WARN] [1797285512.564012611] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:19 P:0.59m Rel:226pts
+[WARN] [1797285513.159304962] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:22 P:0.67m Rel:228pts
+[WARN] [1797285513.759421713] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:24 P:0.74m Rel:229pts
+[WARN] [1797285514.358865090] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:26 P:0.81m Rel:229pts
+[WARN] [1797285514.959306847] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:27 P:0.88m Rel:234pts
+[WARN] [1797285515.459566852] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:29 P:0.95m Rel:236pts
+[WARN] [1797285515.962916542] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:32 P:1.00m Rel:239pts
+[WARN] [1797285516.562127638] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:34 P:1.07m Rel:243pts
+[WARN] [1797285517.162051710] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:36 P:1.15m Rel:247pts
+[WARN] [1797285517.662710902] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:37 P:1.21m Rel:247pts
+[WARN] [1797285518.166006881] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:38 P:1.27m Rel:247pts
+[WARN] [1797285518.767529483] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:40 P:1.34m Rel:247pts
+[WARN] [1797285519.367829816] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:43 P:1.41m Rel:247pts
+[WARN] [1797285519.966384271] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:46 P:1.48m Rel:247pts
+[WARN] [1797285520.467415136] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:47 P:1.55m Rel:247pts
+[WARN] [1797285520.969547195] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:49 P:1.60m Rel:247pts
+[WARN] [1797285521.568837704] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:52 P:1.67m Rel:247pts
+[WARN] [1797285522.170067921] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:53 P:1.75m Rel:245pts
+[WARN] [1797285522.670243871] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:55 P:1.81m Rel:243pts
+[WARN] [1797285523.170493258] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:57 P:1.87m Rel:245pts
+[WARN] [1797285523.672270104] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:57 P:1.93m Rel:245pts
+[WARN] [1797285524.172314292] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:59 P:1.99m Rel:246pts
+[WARN] [1797285524.675825906] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:61 P:2.05m Rel:247pts
+[WARN] [1797285525.175953100] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:64 P:2.11m Rel:247pts
+[WARN] [1797285525.772207917] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:66 P:2.18m Rel:247pts
+[WARN] [1797285526.272947408] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:67 P:2.24m Rel:247pts
+[WARN] [1797285526.773708393] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:70 P:2.30m Rel:247pts
+[WARN] [1797285527.275122620] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:72 P:2.36m Rel:247pts
+[WARN] [1797285527.776445216] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:75 P:2.42m Rel:247pts
+[WARN] [1797285528.276626435] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:76 P:2.48m Rel:247pts
+[WARN] [1797285528.776961201] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:79 P:2.54m Rel:247pts
+[WARN] [1797285529.278011123] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:80 P:2.60m Rel:248pts
+[WARN] [1797285529.778337019] [lidar_cbf_smart_tracer]: [TRACKING] Objs:1 V:82 P:2.66m Rel:248pts
+[INFO] [1797285530.276573861] [lidar_cbf_smart_tracer]: Pillar #2 (82v r=0.17m).
+[INFO] [1797285530.277039022] [lidar_cbf_smart_tracer]: Invalidated 9 cells near (-1.10,1.10) r=0.17m.
+[WARN] [1797285530.586196724] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.97] safe:[0.20,0.90]
+[WARN] [1797285531.088794093] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.69] safe:[0.20,0.50]
+[WARN] [1797285531.679457237] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.45] safe:[0.19,0.37]
+[WARN] [1797285532.181971997] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.27] safe:[0.16,0.27]
+[WARN] [1797285532.686228861] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.18] safe:[0.06,-0.25]
+[WARN] [1797285533.292611234] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.18] safe:[0.19,0.18]
+[WARN] [1797285534.785134541] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.03] safe:[0.18,0.10]
+[WARN] [1797285535.286577376] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.01] safe:[0.14,0.00]
+[WARN] [1797285535.787104294] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.59] safe:[0.11,0.25]
+[WARN] [1797285536.299572900] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.76] safe:[0.14,0.71]
+[INFO] [1797285536.786253224] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[WARN] [1797285536.884963967] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,0.83] safe:[0.10,0.46]
+[INFO] [1797285537.386054649] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285537.388047851] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:0 P:0.00m Rel:244pts
+[WARN] [1797285537.889229259] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:3 P:0.06m Rel:241pts
+[WARN] [1797285538.389422327] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:5 P:0.11m Rel:243pts
+[WARN] [1797285538.889724671] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:6 P:0.18m Rel:243pts
+[WARN] [1797285539.392318958] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:8 P:0.23m Rel:242pts
+[WARN] [1797285539.994411942] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:11 P:0.31m Rel:243pts
+[WARN] [1797285540.593246980] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:13 P:0.38m Rel:247pts
+[WARN] [1797285541.198953669] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:15 P:0.45m Rel:248pts
+[WARN] [1797285541.795137958] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:17 P:0.52m Rel:249pts
+[WARN] [1797285542.393585221] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:19 P:0.59m Rel:251pts
+[WARN] [1797285542.895491620] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:20 P:0.65m Rel:252pts
+[WARN] [1797285543.395791798] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:23 P:0.71m Rel:252pts
+[WARN] [1797285543.896683199] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:25 P:0.78m Rel:252pts
+[WARN] [1797285544.401284610] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:26 P:0.83m Rel:252pts
+[WARN] [1797285544.999449940] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:29 P:0.91m Rel:256pts
+[WARN] [1797285545.499692060] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:31 P:0.97m Rel:256pts
+[WARN] [1797285546.006374396] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:33 P:1.03m Rel:258pts
+[WARN] [1797285546.605852126] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:35 P:1.10m Rel:259pts
+[WARN] [1797285547.206712442] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:37 P:1.17m Rel:260pts
+[WARN] [1797285547.805278669] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:40 P:1.24m Rel:264pts
+[WARN] [1797285548.403944547] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:43 P:1.31m Rel:264pts
+[WARN] [1797285549.003054952] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:46 P:1.39m Rel:269pts
+[WARN] [1797285549.504304877] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:47 P:1.45m Rel:270pts
+[WARN] [1797285550.005506340] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:49 P:1.51m Rel:272pts
+[WARN] [1797285550.505625571] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:50 P:1.57m Rel:274pts
+[WARN] [1797285551.011536257] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:51 P:1.63m Rel:274pts
+[WARN] [1797285551.609889990] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:54 P:1.70m Rel:277pts
+[WARN] [1797285552.213630227] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:57 P:1.77m Rel:278pts
+[WARN] [1797285552.808857302] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:60 P:1.84m Rel:281pts
+[WARN] [1797285553.409692449] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:61 P:1.91m Rel:284pts
+[WARN] [1797285554.009646645] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:64 P:1.99m Rel:285pts
+[WARN] [1797285554.509918341] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:66 P:2.05m Rel:285pts
+[WARN] [1797285555.015116717] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:69 P:2.11m Rel:286pts
+[WARN] [1797285555.616854905] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:71 P:2.18m Rel:287pts
+[WARN] [1797285556.216409872] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:74 P:2.25m Rel:288pts
+[WARN] [1797285556.815079355] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:77 P:2.32m Rel:287pts
+[WARN] [1797285557.413751218] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:80 P:2.39m Rel:287pts
+[WARN] [1797285557.916833829] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:82 P:2.46m Rel:288pts
+[WARN] [1797285558.516632192] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:84 P:2.53m Rel:288pts
+[WARN] [1797285559.019975569] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:86 P:2.59m Rel:287pts
+[WARN] [1797285559.615498254] [lidar_cbf_smart_tracer]: [TRACKING] Objs:2 V:88 P:2.66m Rel:287pts
+[INFO] [1797285560.014261644] [lidar_cbf_smart_tracer]: Pillar #3 (91v r=0.17m).
+[INFO] [1797285560.014768500] [lidar_cbf_smart_tracer]: Invalidated 8 cells near (-0.00,1.10) r=0.17m.
+[WARN] [1797285560.042681775] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,2.62] safe:[0.12,-0.10]
+[WARN] [1797285560.621862905] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,2.42] safe:[0.14,0.70]
+[WARN] [1797285561.218582486] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,2.04] safe:[0.08,1.10]
+[WARN] [1797285564.422418786] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.55] safe:[0.18,0.32]
+[WARN] [1797285564.922590010] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.03] safe:[0.14,0.31]
+[WARN] [1797285565.423910005] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.32] safe:[0.08,0.25]
+[WARN] [1797285565.926664066] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.24] safe:[0.07,0.24]
+[WARN] [1797285566.427089447] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.25] safe:[0.05,-0.30]
+[WARN] [1797285567.027967078] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.24] safe:[0.05,0.22]
+[WARN] [1797285567.528270933] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.17] safe:[0.05,-0.40]
+[WARN] [1797285568.029200002] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.29] safe:[0.05,-0.15]
+[INFO] [1797285568.432541323] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[WARN] [1797285568.529711528] [lidar_cbf_smart_tracer]: [CBF_ALIGNING] nom:[0.05,-1.83] safe:[0.05,-0.30]
+[WARN] [1797285569.125265804] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,-1.65] safe:[0.05,-1.65]
+[INFO] [1797285569.624972589] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285569.626822221] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:0 P:0.00m Rel:280pts
+[WARN] [1797285570.126993637] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:5 P:0.05m Rel:280pts
+[WARN] [1797285570.630343822] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:7 P:0.11m Rel:281pts
+[WARN] [1797285571.237256425] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:10 P:0.19m Rel:282pts
+[WARN] [1797285571.833232858] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:13 P:0.26m Rel:283pts
+[WARN] [1797285572.437045277] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:15 P:0.33m Rel:284pts
+[WARN] [1797285573.036523630] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:17 P:0.40m Rel:285pts
+[WARN] [1797285573.536678609] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:19 P:0.47m Rel:283pts
+[WARN] [1797285574.132488193] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:22 P:0.53m Rel:284pts
+[WARN] [1797285574.642879450] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:25 P:0.59m Rel:285pts
+[WARN] [1797285575.241970403] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:26 P:0.67m Rel:285pts
+[WARN] [1797285575.837532204] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:26 P:0.74m Rel:284pts
+[WARN] [1797285576.338003731] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:27 P:0.80m Rel:283pts
+[WARN] [1797285576.838313014] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:30 P:0.86m Rel:284pts
+[WARN] [1797285577.341645535] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:31 P:0.92m Rel:284pts
+[WARN] [1797285577.845814858] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:32 P:0.98m Rel:284pts
+[WARN] [1797285578.445389552] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:34 P:1.05m Rel:282pts
+[WARN] [1797285579.041796656] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:37 P:1.12m Rel:286pts
+[WARN] [1797285579.641812665] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:40 P:1.19m Rel:288pts
+[WARN] [1797285580.246226635] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:42 P:1.27m Rel:289pts
+[WARN] [1797285580.842864739] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:44 P:1.34m Rel:289pts
+[WARN] [1797285581.344239886] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:45 P:1.40m Rel:290pts
+[WARN] [1797285581.844379103] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:46 P:1.46m Rel:292pts
+[WARN] [1797285582.345840052] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:48 P:1.52m Rel:290pts
+[WARN] [1797285582.846440325] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:51 P:1.58m Rel:290pts
+[WARN] [1797285583.446991750] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:52 P:1.65m Rel:292pts
+[WARN] [1797285584.048133667] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:55 P:1.72m Rel:292pts
+[WARN] [1797285584.648985684] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:57 P:1.79m Rel:293pts
+[WARN] [1797285585.248295789] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:61 P:1.87m Rel:296pts
+[WARN] [1797285585.846773555] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:63 P:1.94m Rel:296pts
+[WARN] [1797285586.348758749] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:64 P:2.00m Rel:296pts
+[WARN] [1797285586.849736033] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:67 P:2.06m Rel:296pts
+[WARN] [1797285587.451028027] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:70 P:2.13m Rel:296pts
+[WARN] [1797285587.951146138] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:72 P:2.20m Rel:296pts
+[WARN] [1797285588.455311349] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:75 P:2.25m Rel:296pts
+[WARN] [1797285589.052576405] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:77 P:2.32m Rel:296pts
+[WARN] [1797285589.652695454] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:80 P:2.39m Rel:296pts
+[WARN] [1797285590.154775656] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:81 P:2.45m Rel:296pts
+[WARN] [1797285590.655820502] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:84 P:2.52m Rel:297pts
+[WARN] [1797285591.255004591] [lidar_cbf_smart_tracer]: [TRACKING] Objs:3 V:86 P:2.59m Rel:297pts
+[INFO] [1797285591.753114196] [lidar_cbf_smart_tracer]: Pillar #4 (87v r=0.17m).
+[INFO] [1797285591.754081026] [lidar_cbf_smart_tracer]: Invalidated 8 cells near (0.00,-0.00) r=0.17m.
+[WARN] [1797285591.786979860] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,2.28] safe:[0.12,0.15]
+[WARN] [1797285592.354818517] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,2.06] safe:[0.20,0.70]
+[WARN] [1797285592.858620814] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.76] safe:[0.20,0.38]
+[WARN] [1797285593.361257104] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.86] safe:[0.19,0.39]
+[WARN] [1797285593.864802662] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.71] safe:[0.16,0.33]
+[WARN] [1797285594.464025447] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.72] safe:[0.11,0.33]
+[WARN] [1797285595.061506340] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.24] safe:[0.07,0.24]
+[WARN] [1797285595.562624331] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.18] safe:[0.05,-0.60]
+[WARN] [1797285597.864212828] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.06] safe:[0.18,0.10]
+[INFO] [1797285597.964750402] [lidar_cbf_smart_tracer]: Odom snap 0.035m (conf=14pts)
+[INFO] [1797285597.966271325] [lidar_cbf_smart_tracer]: Boundary grid corrected by (-0.008,0.035)m snap.
+[WARN] [1797285598.367638336] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.03] safe:[0.14,0.10]
+[WARN] [1797285598.869494929] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.08] safe:[0.10,0.90]
+[WARN] [1797285599.370673254] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.89] safe:[0.16,0.44]
+[INFO] [1797285599.666994130] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[WARN] [1797285599.962917469] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,0.86] safe:[0.05,0.86]
+[INFO] [1797285600.263307493] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285600.265433471] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:0 P:0.00m Rel:216pts
+[WARN] [1797285600.767209372] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:3 P:0.05m Rel:221pts
+[WARN] [1797285601.267676584] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:4 P:0.11m Rel:221pts
+[WARN] [1797285601.768385295] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:4 P:0.17m Rel:226pts
+[WARN] [1797285602.270812496] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:6 P:0.23m Rel:229pts
+[WARN] [1797285602.871686557] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:8 P:0.31m Rel:230pts
+[WARN] [1797285603.472034015] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:10 P:0.38m Rel:230pts
+[WARN] [1797285604.075528768] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:13 P:0.45m Rel:232pts
+[WARN] [1797285604.673325938] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:15 P:0.52m Rel:232pts
+[WARN] [1797285605.174362599] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:16 P:0.59m Rel:230pts
+[WARN] [1797285605.680421777] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:19 P:0.64m Rel:232pts
+[WARN] [1797285606.279229036] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:21 P:0.71m Rel:230pts
+[WARN] [1797285606.878590688] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:24 P:0.79m Rel:228pts
+[WARN] [1797285607.479078412] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:26 P:0.86m Rel:225pts
+[WARN] [1797285607.979839284] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:28 P:0.92m Rel:224pts
+[WARN] [1797285608.486239680] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:30 P:0.98m Rel:225pts
+[WARN] [1797285609.079637437] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:31 P:1.05m Rel:226pts
+[WARN] [1797285609.579685734] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:32 P:1.11m Rel:226pts
+[WARN] [1797285610.081294185] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:35 P:1.17m Rel:229pts
+[WARN] [1797285610.581422036] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:36 P:1.24m Rel:231pts
+[WARN] [1797285611.082597264] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:39 P:1.29m Rel:232pts
+[WARN] [1797285611.584610647] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:40 P:1.36m Rel:232pts
+[WARN] [1797285612.084900203] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:42 P:1.41m Rel:232pts
+[WARN] [1797285612.686137104] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:45 P:1.48m Rel:233pts
+[WARN] [1797285613.285331114] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:47 P:1.55m Rel:233pts
+[WARN] [1797285613.786658975] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:48 P:1.62m Rel:232pts
+[WARN] [1797285614.291834482] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:49 P:1.67m Rel:233pts
+[WARN] [1797285614.886960175] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:52 P:1.75m Rel:236pts
+[WARN] [1797285615.388330087] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:53 P:1.81m Rel:236pts
+[WARN] [1797285615.892251269] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:55 P:1.87m Rel:237pts
+[WARN] [1797285616.392516626] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:57 P:1.93m Rel:239pts
+[WARN] [1797285616.894487792] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:59 P:1.99m Rel:239pts
+[WARN] [1797285617.492196585] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:61 P:2.06m Rel:240pts
+[WARN] [1797285617.993648122] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:64 P:2.12m Rel:240pts
+[WARN] [1797285618.494409635] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:66 P:2.18m Rel:242pts
+[WARN] [1797285618.995678175] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:67 P:2.24m Rel:242pts
+[WARN] [1797285619.496417750] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:69 P:2.30m Rel:242pts
+[WARN] [1797285620.098045537] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:71 P:2.37m Rel:242pts
+[WARN] [1797285620.696574339] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:75 P:2.44m Rel:242pts
+[WARN] [1797285621.199156375] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:76 P:2.51m Rel:242pts
+[WARN] [1797285621.795592822] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:79 P:2.57m Rel:242pts
+[WARN] [1797285622.299417826] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:81 P:2.63m Rel:242pts
+[WARN] [1797285622.899132560] [lidar_cbf_smart_tracer]: [TRACKING] Objs:4 V:84 P:2.71m Rel:242pts
+[INFO] [1797285622.995641761] [lidar_cbf_smart_tracer]: Pillar #5 (84v r=0.17m).
+[INFO] [1797285622.996349717] [lidar_cbf_smart_tracer]: Invalidated 7 cells near (-0.01,-1.06) r=0.17m.
+[WARN] [1797285623.022977465] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,2.23] safe:[0.12,-0.10]
+[WARN] [1797285623.597711471] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,2.18] safe:[0.15,0.72]
+[WARN] [1797285624.100754274] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.80] safe:[0.09,1.01]
+[WARN] [1797285627.910997968] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.36] safe:[0.19,0.36]
+[WARN] [1797285628.511234590] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.23] safe:[0.19,0.24]
+[INFO] [1797285628.905321972] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[WARN] [1797285629.103313997] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,0.80] safe:[0.09,0.79]
+[WARN] [1797285629.606027395] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,0.49] safe:[0.05,0.49]
+[INFO] [1797285629.704485083] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285629.706312921] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:0 P:0.00m Rel:239pts
+[WARN] [1797285630.207146007] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:4 P:0.05m Rel:239pts
+[WARN] [1797285630.707725471] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:7 P:0.11m Rel:239pts
+[WARN] [1797285631.208025896] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:9 P:0.17m Rel:239pts
+[WARN] [1797285631.709900166] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:11 P:0.23m Rel:239pts
+[WARN] [1797285632.211744477] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:12 P:0.30m Rel:240pts
+[WARN] [1797285632.716136918] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:14 P:0.35m Rel:241pts
+[WARN] [1797285633.316069791] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:17 P:0.43m Rel:241pts
+[WARN] [1797285633.915555090] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:20 P:0.50m Rel:241pts
+[WARN] [1797285634.515753283] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:22 P:0.57m Rel:242pts
+[WARN] [1797285635.016426441] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:23 P:0.64m Rel:244pts
+[WARN] [1797285635.516966491] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:25 P:0.70m Rel:244pts
+[WARN] [1797285636.017624031] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:27 P:0.76m Rel:244pts
+[WARN] [1797285636.522108570] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:29 P:0.81m Rel:244pts
+[WARN] [1797285637.118117699] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:32 P:0.88m Rel:244pts
+[WARN] [1797285637.619440953] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:34 P:0.94m Rel:244pts
+[WARN] [1797285638.120118429] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:35 P:1.00m Rel:244pts
+[WARN] [1797285638.718747426] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:38 P:1.07m Rel:244pts
+[WARN] [1797285639.219733205] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:39 P:1.13m Rel:244pts
+[WARN] [1797285639.721472647] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:40 P:1.19m Rel:244pts
+[WARN] [1797285640.223237486] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:42 P:1.26m Rel:244pts
+[WARN] [1797285640.724411203] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:44 P:1.32m Rel:244pts
+[WARN] [1797285641.224755118] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:45 P:1.38m Rel:244pts
+[WARN] [1797285641.726727883] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:46 P:1.43m Rel:244pts
+[WARN] [1797285642.327672253] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:48 P:1.51m Rel:244pts
+[WARN] [1797285642.926496251] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:50 P:1.58m Rel:244pts
+[WARN] [1797285643.426763518] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:52 P:1.64m Rel:244pts
+[WARN] [1797285643.930941615] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:55 P:1.70m Rel:244pts
+[WARN] [1797285644.528107571] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:58 P:1.77m Rel:244pts
+[WARN] [1797285645.029191442] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:59 P:1.84m Rel:244pts
+[WARN] [1797285645.530109602] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:62 P:1.90m Rel:244pts
+[WARN] [1797285646.030778255] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:64 P:1.95m Rel:244pts
+[WARN] [1797285646.534304127] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:66 P:2.01m Rel:245pts
+[WARN] [1797285647.035781308] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:68 P:2.08m Rel:245pts
+[WARN] [1797285647.536444438] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:70 P:2.13m Rel:245pts
+[WARN] [1797285648.135583437] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:72 P:2.20m Rel:245pts
+[WARN] [1797285648.736068206] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:73 P:2.27m Rel:245pts
+[WARN] [1797285649.334529249] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:74 P:2.35m Rel:245pts
+[WARN] [1797285649.836512044] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:76 P:2.41m Rel:246pts
+[WARN] [1797285650.337664895] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:79 P:2.47m Rel:247pts
+[WARN] [1797285650.838074803] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:81 P:2.53m Rel:248pts
+[WARN] [1797285651.339675772] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:83 P:2.59m Rel:248pts
+[WARN] [1797285651.840490633] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:84 P:2.65m Rel:248pts
+[WARN] [1797285652.340949977] [lidar_cbf_smart_tracer]: [TRACKING] Objs:5 V:86 P:2.71m Rel:248pts
+[INFO] [1797285652.539951962] [lidar_cbf_smart_tracer]: Pillar #6 (87v r=0.17m).
+[INFO] [1797285652.540826042] [lidar_cbf_smart_tracer]: Invalidated 11 cells near (-1.11,-1.07) r=0.17m.
+[WARN] [1797285653.942288969] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.31] safe:[0.19,0.31]
+[WARN] [1797285654.444701226] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.20] safe:[0.16,0.20]
+[WARN] [1797285654.945149855] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.06] safe:[0.05,0.60]
+[WARN] [1797285655.448031268] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.15] safe:[0.18,0.58]
+[WARN] [1797285655.949708086] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.64] safe:[0.18,0.10]
+[INFO] [1797285656.243900654] [lidar_cbf_smart_tracer]: Odom snap 0.032m (conf=10pts)
+[INFO] [1797285656.244576331] [lidar_cbf_smart_tracer]: Boundary grid corrected by (-0.030,0.008)m snap.
+[WARN] [1797285656.550180354] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.13] safe:[0.14,-0.10]
+[WARN] [1797285657.053319658] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.10] safe:[0.13,-0.10]
+[WARN] [1797285657.648545729] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.05] safe:[0.13,-0.10]
+[WARN] [1797285658.151843567] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.00] safe:[0.15,0.00]
+[WARN] [1797285661.565839361] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.67] safe:[0.18,-0.15]
+[WARN] [1797285662.157535691] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.59] safe:[0.17,-0.19]
+[WARN] [1797285662.660150301] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.60] safe:[0.17,0.18]
+[WARN] [1797285663.254479016] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.79] safe:[0.18,0.10]
+[INFO] [1797285663.353527615] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[INFO] [1797285663.750894818] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285663.752310344] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:0 P:0.00m Rel:193pts
+[WARN] [1797285664.253647135] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:4 P:0.05m Rel:196pts
+[WARN] [1797285664.759312897] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:6 P:0.11m Rel:198pts
+[WARN] [1797285665.360625178] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:7 P:0.19m Rel:200pts
+[WARN] [1797285665.958087181] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:9 P:0.26m Rel:199pts
+[WARN] [1797285666.458615663] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:11 P:0.32m Rel:199pts
+[WARN] [1797285666.960532787] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:14 P:0.38m Rel:199pts
+[WARN] [1797285667.461252612] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:15 P:0.44m Rel:199pts
+[WARN] [1797285667.966355181] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:17 P:0.50m Rel:199pts
+[WARN] [1797285668.567358026] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:20 P:0.57m Rel:199pts
+[WARN] [1797285669.161983492] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:23 P:0.64m Rel:199pts
+[WARN] [1797285669.663512145] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:25 P:0.70m Rel:199pts
+[WARN] [1797285670.164008363] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:28 P:0.76m Rel:199pts
+[WARN] [1797285670.665824243] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:30 P:0.83m Rel:199pts
+[WARN] [1797285671.166218289] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:32 P:0.89m Rel:201pts
+[WARN] [1797285671.768524812] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:35 P:0.95m Rel:201pts
+[WARN] [1797285672.372003836] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:38 P:1.03m Rel:202pts
+[WARN] [1797285672.972469940] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:41 P:1.10m Rel:203pts
+[WARN] [1797285673.569960938] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:43 P:1.17m Rel:203pts
+[WARN] [1797285674.071329393] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:45 P:1.23m Rel:203pts
+[WARN] [1797285674.572285339] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:46 P:1.30m Rel:203pts
+[WARN] [1797285675.072401929] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:47 P:1.35m Rel:203pts
+[WARN] [1797285675.572990711] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:49 P:1.42m Rel:204pts
+[WARN] [1797285676.073659193] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:51 P:1.48m Rel:204pts
+[WARN] [1797285676.574936389] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:54 P:1.54m Rel:204pts
+[WARN] [1797285677.076561754] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:56 P:1.60m Rel:204pts
+[WARN] [1797285677.673383191] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:58 P:1.66m Rel:204pts
+[WARN] [1797285678.175231755] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:61 P:1.72m Rel:204pts
+[WARN] [1797285678.676113864] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:62 P:1.78m Rel:204pts
+[WARN] [1797285679.176496068] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:63 P:1.85m Rel:205pts
+[WARN] [1797285679.676884828] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:65 P:1.91m Rel:205pts
+[WARN] [1797285680.177710413] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:66 P:1.96m Rel:206pts
+[WARN] [1797285680.678736945] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:68 P:2.02m Rel:206pts
+[WARN] [1797285681.179808969] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:70 P:2.08m Rel:207pts
+[WARN] [1797285681.679942019] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:72 P:2.15m Rel:207pts
+[WARN] [1797285682.184124938] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:75 P:2.20m Rel:207pts
+[WARN] [1797285682.781881592] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:76 P:2.27m Rel:208pts
+[WARN] [1797285683.386362274] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:80 P:2.35m Rel:209pts
+[WARN] [1797285683.983040690] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:83 P:2.42m Rel:209pts
+[WARN] [1797285684.583026580] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:85 P:2.49m Rel:210pts
+[WARN] [1797285685.083290955] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:87 P:2.56m Rel:210pts
+[WARN] [1797285685.585026369] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:89 P:2.61m Rel:210pts
+[WARN] [1797285686.085384316] [lidar_cbf_smart_tracer]: [TRACKING] Objs:6 V:90 P:2.68m Rel:210pts
+[INFO] [1797285686.387961412] [lidar_cbf_smart_tracer]: Pillar #7 (91v r=0.17m).
+[INFO] [1797285686.388431653] [lidar_cbf_smart_tracer]: Invalidated 7 cells near (1.06,-1.05) r=0.17m.
+[WARN] [1797285687.393820366] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.25] safe:[0.19,0.25]
+[WARN] [1797285687.988928613] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.13] safe:[0.13,0.15]
+[WARN] [1797285688.489716140] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.04] safe:[0.05,0.60]
+[WARN] [1797285688.995684600] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.33] safe:[0.19,0.32]
+[INFO] [1797285689.402384260] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[WARN] [1797285689.586829701] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,0.70] safe:[0.09,0.70]
+[INFO] [1797285689.986875251] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285689.990564014] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:0 P:0.00m Rel:205pts
+[WARN] [1797285690.596056455] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:2 P:0.07m Rel:206pts
+[WARN] [1797285691.191585194] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:5 P:0.14m Rel:206pts
+[WARN] [1797285691.692972976] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:6 P:0.20m Rel:206pts
+[WARN] [1797285692.193924173] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:8 P:0.26m Rel:206pts
+[WARN] [1797285692.693953293] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:9 P:0.32m Rel:206pts
+[WARN] [1797285693.195989874] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:11 P:0.38m Rel:206pts
+[WARN] [1797285693.795685951] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:13 P:0.45m Rel:206pts
+[WARN] [1797285694.295933224] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:14 P:0.52m Rel:206pts
+[WARN] [1797285694.797780367] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:15 P:0.57m Rel:207pts
+[WARN] [1797285695.298576105] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:17 P:0.64m Rel:207pts
+[WARN] [1797285695.799858253] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:20 P:0.69m Rel:208pts
+[WARN] [1797285696.405203835] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:22 P:0.76m Rel:208pts
+[WARN] [1797285697.000339323] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:24 P:0.83m Rel:209pts
+[WARN] [1797285697.501253966] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:26 P:0.90m Rel:210pts
+[WARN] [1797285698.003584473] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:28 P:0.95m Rel:208pts
+[WARN] [1797285698.604641256] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:30 P:1.03m Rel:208pts
+[WARN] [1797285699.104965361] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:32 P:1.09m Rel:209pts
+[WARN] [1797285699.612213875] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:35 P:1.15m Rel:210pts
+[WARN] [1797285700.205426723] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:38 P:1.22m Rel:210pts
+[WARN] [1797285700.706091525] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:40 P:1.28m Rel:210pts
+[WARN] [1797285701.208740887] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:43 P:1.34m Rel:210pts
+[WARN] [1797285701.807706296] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:44 P:1.41m Rel:210pts
+[WARN] [1797285702.308783590] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:46 P:1.48m Rel:210pts
+[WARN] [1797285702.809144313] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:48 P:1.53m Rel:211pts
+[WARN] [1797285703.309905258] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:49 P:1.59m Rel:211pts
+[WARN] [1797285703.812297188] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:51 P:1.65m Rel:211pts
+[WARN] [1797285704.314713857] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:53 P:1.72m Rel:211pts
+[WARN] [1797285704.910330311] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:55 P:1.78m Rel:212pts
+[WARN] [1797285705.417149420] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:56 P:1.84m Rel:212pts
+[WARN] [1797285706.018262797] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:59 P:1.91m Rel:212pts
+[WARN] [1797285706.615711246] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:61 P:1.99m Rel:214pts
+[WARN] [1797285707.214588441] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:64 P:2.06m Rel:215pts
+[WARN] [1797285707.716130039] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:66 P:2.12m Rel:215pts
+[WARN] [1797285708.216402539] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:67 P:2.18m Rel:215pts
+[WARN] [1797285708.817175789] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:70 P:2.25m Rel:218pts
+[WARN] [1797285709.317424272] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:72 P:2.31m Rel:218pts
+[WARN] [1797285709.823334100] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:75 P:2.37m Rel:218pts
+[WARN] [1797285710.424451628] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:76 P:2.44m Rel:219pts
+[WARN] [1797285711.021569796] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:78 P:2.51m Rel:220pts
+[WARN] [1797285711.521709943] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:80 P:2.57m Rel:221pts
+[WARN] [1797285712.023449335] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:83 P:2.63m Rel:221pts
+[WARN] [1797285712.625087446] [lidar_cbf_smart_tracer]: [TRACKING] Objs:7 V:84 P:2.71m Rel:222pts
+[INFO] [1797285712.821966298] [lidar_cbf_smart_tracer]: Pillar #8 (85v r=0.17m).
+[INFO] [1797285712.822256981] [lidar_cbf_smart_tracer]: Invalidated 9 cells near (1.06,0.04) r=0.17m.
+[WARN] [1797285712.852270450] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.20] safe:[0.12,-0.25]
+[WARN] [1797285713.423337905] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.01] safe:[0.20,-0.68]
+[WARN] [1797285713.925415956] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.83] safe:[0.19,-0.44]
+[WARN] [1797285714.426426909] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.66] safe:[0.17,-0.32]
+[WARN] [1797285714.929559734] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.55] safe:[0.16,-0.31]
+[WARN] [1797285715.430072200] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.11] safe:[0.07,-0.17]
+[WARN] [1797285715.930425620] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.08] safe:[0.13,-0.10]
+[WARN] [1797285716.432159625] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.03] safe:[0.16,-0.10]
+[INFO] [1797285717.728123163] [lidar_cbf_smart_tracer]: Odom snap 0.034m (conf=18pts)
+[INFO] [1797285717.728932764] [lidar_cbf_smart_tracer]: Boundary grid corrected by (0.029,-0.018)m snap.
+[WARN] [1797285720.033810275] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.74] safe:[0.19,-0.25]
+[WARN] [1797285720.535402634] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.67] safe:[0.17,-0.23]
+[WARN] [1797285721.036186643] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.72] safe:[0.16,-0.10]
+[INFO] [1797285721.433327861] [lidar_cbf_smart_tracer]: Target surface reached — aligning.
+[WARN] [1797285721.633432940] [lidar_cbf_smart_tracer]: [ALIGNING] nom:[0.05,0.86] safe:[0.08,0.70]
+[INFO] [1797285722.032952091] [lidar_cbf_smart_tracer]: Aligned — tracing.
+[WARN] [1797285722.034072873] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:0 P:0.00m Rel:182pts
+[WARN] [1797285722.535828828] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:4 P:0.05m Rel:185pts
+[WARN] [1797285723.041267084] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:6 P:0.11m Rel:186pts
+[WARN] [1797285723.636447382] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:9 P:0.19m Rel:187pts
+[WARN] [1797285724.136712602] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:11 P:0.25m Rel:189pts
+[WARN] [1797285724.640524748] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:14 P:0.31m Rel:191pts
+[WARN] [1797285725.239199606] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:17 P:0.38m Rel:191pts
+[WARN] [1797285725.740995694] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:19 P:0.44m Rel:191pts
+[WARN] [1797285726.242063441] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:22 P:0.50m Rel:191pts
+[WARN] [1797285726.742330464] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:23 P:0.56m Rel:191pts
+[WARN] [1797285727.242537148] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:24 P:0.62m Rel:191pts
+[WARN] [1797285727.743408527] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:26 P:0.68m Rel:191pts
+[WARN] [1797285728.245948362] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:28 P:0.74m Rel:191pts
+[WARN] [1797285728.845934261] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:31 P:0.81m Rel:191pts
+[WARN] [1797285729.444516183] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:34 P:0.88m Rel:192pts
+[WARN] [1797285729.946272449] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:35 P:0.95m Rel:192pts
+[WARN] [1797285730.447369454] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:37 P:1.01m Rel:192pts
+[WARN] [1797285731.047376335] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:38 P:1.07m Rel:192pts
+[WARN] [1797285731.548339188] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:39 P:1.14m Rel:192pts
+[WARN] [1797285732.048595864] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:41 P:1.20m Rel:192pts
+[WARN] [1797285732.550181482] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:43 P:1.26m Rel:192pts
+[WARN] [1797285733.054622387] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:46 P:1.31m Rel:192pts
+[WARN] [1797285733.655412108] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:48 P:1.39m Rel:192pts
+[WARN] [1797285734.252137315] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:51 P:1.46m Rel:193pts
+[WARN] [1797285734.752207326] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:52 P:1.52m Rel:193pts
+[WARN] [1797285735.254342816] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:55 P:1.58m Rel:193pts
+[WARN] [1797285735.756502213] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:56 P:1.64m Rel:193pts
+[WARN] [1797285736.260169612] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:57 P:1.70m Rel:194pts
+[WARN] [1797285736.853825014] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:60 P:1.77m Rel:194pts
+[WARN] [1797285737.354952693] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:61 P:1.83m Rel:194pts
+[WARN] [1797285737.855643731] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:64 P:1.89m Rel:194pts
+[WARN] [1797285738.357447511] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:66 P:1.95m Rel:195pts
+[WARN] [1797285738.858375621] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:68 P:2.01m Rel:196pts
+[WARN] [1797285739.359317731] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:70 P:2.07m Rel:196pts
+[WARN] [1797285739.860560044] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:73 P:2.14m Rel:195pts
+[WARN] [1797285740.361287237] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:75 P:2.20m Rel:198pts
+[WARN] [1797285740.862492070] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:77 P:2.25m Rel:198pts
+[WARN] [1797285741.362996882] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:79 P:2.31m Rel:199pts
+[WARN] [1797285741.865907642] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:81 P:2.37m Rel:200pts
+[WARN] [1797285742.464617242] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:84 P:2.44m Rel:201pts
+[WARN] [1797285742.964883305] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:86 P:2.50m Rel:203pts
+[WARN] [1797285743.467769494] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:87 P:2.56m Rel:203pts
+[WARN] [1797285744.068267363] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:90 P:2.63m Rel:203pts
+[WARN] [1797285744.668567147] [lidar_cbf_smart_tracer]: [TRACKING] Objs:8 V:93 P:2.71m Rel:203pts
+[INFO] [1797285744.764163359] [lidar_cbf_smart_tracer]: Pillar #9 (93v r=0.17m).
+[INFO] [1797285744.764712939] [lidar_cbf_smart_tracer]: Invalidated 8 cells near (1.09,1.12) r=0.17m.
+[INFO] [1797285744.780580654] [lidar_cbf_smart_tracer]: Stability check 1/3 (delta=14, total=196)
+[WARN] [1797285745.069071950] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.83] safe:[0.21,0.90]
+[WARN] [1797285747.078040563] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.32] safe:[0.19,0.32]
+[WARN] [1797285747.672023908] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.18] safe:[0.15,0.85]
+[INFO] [1797285747.769801163] [lidar_cbf_smart_tracer]: Stability check 2/3 (delta=2, total=194)
+[WARN] [1797285748.175346884] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.25] safe:[0.15,0.15]
+[WARN] [1797285748.677971546] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.46] safe:[0.17,0.12]
+[INFO] [1797285749.169740337] [lidar_cbf_smart_tracer]: Odom snap 0.032m (conf=23pts)
+[INFO] [1797285749.170262019] [lidar_cbf_smart_tracer]: Boundary grid corrected by (-0.003,0.032)m snap.
+[WARN] [1797285749.276163763] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.60] safe:[0.17,0.00]
+[WARN] [1797285749.877083033] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.64] safe:[0.14,-0.15]
+[WARN] [1797285750.377237637] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.62] safe:[0.13,-0.20]
+[WARN] [1797285750.878744513] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-1.64] safe:[0.06,-0.10]
+[WARN] [1797285751.483351137] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.19] safe:[0.05,0.10]
+[WARN] [1797285752.877649206] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.99] safe:[0.18,-1.02]
+[INFO] [1797285753.278594026] [lidar_cbf_smart_tracer]: Odom snap 0.040m (conf=16pts)
+[INFO] [1797285753.279000125] [lidar_cbf_smart_tracer]: Boundary grid corrected by (0.040,-0.008)m snap.
+[WARN] [1797285753.379880700] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.80] safe:[0.05,0.60]
+[WARN] [1797285753.884972648] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.94] safe:[0.11,-0.55]
+[WARN] [1797285754.481018403] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.69] safe:[0.11,-0.29]
+[WARN] [1797285755.081716568] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.52] safe:[0.06,-0.21]
+[WARN] [1797285755.679909310] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.52] safe:[0.06,-0.35]
+[WARN] [1797285756.180637887] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.41] safe:[0.05,0.25]
+[WARN] [1797285756.681855597] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.40] safe:[0.05,-0.34]
+[INFO] [1797285756.783504520] [lidar_cbf_smart_tracer]: Stability check 1/3 (delta=0, total=130)
+[WARN] [1797285757.182563840] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.29] safe:[0.05,-0.22]
+[INFO] [1797285757.381767416] [lidar_cbf_smart_tracer]: Odom snap 0.041m (conf=18pts)
+[INFO] [1797285757.382425277] [lidar_cbf_smart_tracer]: Boundary grid corrected by (0.027,-0.031)m snap.
+[WARN] [1797285757.683945811] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.36] safe:[0.05,0.45]
+[WARN] [1797285758.184570263] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.47] safe:[0.05,0.35]
+[WARN] [1797285759.086222101] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.29] safe:[0.18,-1.12]
+[WARN] [1797285759.587345396] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-0.96] safe:[0.11,-0.28]
+[WARN] [1797285760.088856800] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.04] safe:[0.05,0.60]
+[INFO] [1797285761.487152374] [lidar_cbf_smart_tracer]: Odom snap 0.037m (conf=15pts)
+[INFO] [1797285761.487539029] [lidar_cbf_smart_tracer]: Boundary grid corrected by (-0.015,-0.034)m snap.
+[WARN] [1797285761.694867864] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.67] safe:[0.18,-0.10]
+[WARN] [1797285762.293171893] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,0.51] safe:[0.14,0.51]
+[INFO] [1797285762.790057057] [lidar_cbf_smart_tracer]: Stability check 1/3 (delta=12, total=109)
+[WARN] [1797285762.805385151] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-2.09] safe:[0.13,0.24]
+[WARN] [1797285763.390466871] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-2.34] safe:[0.12,0.35]
+[WARN] [1797285763.892312166] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.95] safe:[0.17,0.87]
+[WARN] [1797285764.493939682] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.37] safe:[0.21,1.20]
+[WARN] [1797285764.994350516] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-2.99] safe:[0.15,0.72]
+[INFO] [1797285765.796195667] [lidar_cbf_smart_tracer]: Stability check 2/3 (delta=0, total=109)
+[WARN] [1797285766.295545812] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,1.62] safe:[0.18,1.60]
+[WARN] [1797285767.296275779] [lidar_cbf_smart_tracer]: [CBF_EXPLORE] nom:[0.20,-2.29] safe:[0.18,0.68]
+[INFO] [1797285768.798887126] [lidar_cbf_smart_tracer]: Stability check 3/3 (delta=0, total=109)
+[WARN] [1797285768.799494064] [lidar_cbf_smart_tracer]: 
+**************************************************
+ BOUNDARY STABLE — MISSION COMPLETE
+**************************************************
+[INFO] [1797285768.812602962] [lidar_cbf_smart_tracer]: Radial sweep: 361 -> 20 vertices (RDP eps=0.10m, 360 bins, 5-tap iron).
+[INFO] [1797285768.814767854] [lidar_cbf_smart_tracer]: Final map -> /home/adithya/cbf_map_FINAL_1797285768.json  (5KB | 9 pillars | 20 boundary vertices)
+[INFO] [1797285768.826142831] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285770.897648332] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285772.899033225] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285774.902812353] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285776.904517531] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285778.908148647] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285780.910992819] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285782.911979414] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285784.938835064] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285786.939268582] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285788.942197739] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285790.944816217] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285792.947564331] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285794.951180488] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285796.953959752] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285798.957180493] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285800.959857871] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285802.962334776] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285804.964835943] [lidar_cbf_smart_tracer]: DONE. Frozen.
+[INFO] [1797285806.968889473] [lidar_cbf_smart_tracer]: DONE. Frozen.

@@ -1,0 +1,137 @@
+{
+ "label": "sim_pc",
+ "host": "Adi",
+ "topics": {
+  "/map": {
+   "msgs": 382,
+   "bytes": 117097689,
+   "bytes_per_s": 307309.77691213315,
+   "hz": 0.9998918510127277
+  },
+  "/map_updates": {
+   "msgs": 0,
+   "bytes": 0,
+   "bytes_per_s": null,
+   "hz": null
+  },
+  "/submap_list": {
+   "msgs": 1271,
+   "bytes": 987312,
+   "bytes_per_s": 2591.4016030874554,
+   "hz": 3.3333738837581923
+  },
+  "/cbf_contour_map": {
+   "msgs": 1,
+   "bytes": 6496,
+   "bytes_per_s": null,
+   "hz": null
+  },
+  "/cbf_map_markers": {
+   "msgs": 60,
+   "bytes": 1291600,
+   "bytes_per_s": 3803.7985354714024,
+   "hz": 0.173756668932187
+  },
+  "/scan": {
+   "msgs": 1908,
+   "bytes": 5617152,
+   "bytes_per_s": 14707.244501473546,
+   "hz": 4.993049015641744
+  }
+ },
+ "processes": {
+  "gazebo": {
+   "cpu_percent": {
+    "n": 382,
+    "mean": 39.05890052356021,
+    "min": 0.0,
+    "p50": 39.25,
+    "p95": 43.995,
+    "max": 46.0
+   },
+   "rss_mb": {
+    "n": 382,
+    "mean": 317.26989528795815,
+    "min": 316.8,
+    "p50": 317.3,
+    "p95": 317.3,
+    "max": 317.6
+   }
+  },
+  "slam": {
+   "cpu_percent": {
+    "n": 764,
+    "mean": 8.74568062827225,
+    "min": 0.0,
+    "p50": 6.0,
+    "p95": 17.1,
+    "max": 123.5
+   },
+   "rss_mb": {
+    "n": 764,
+    "mean": 50.739528795811516,
+    "min": 36.1,
+    "p50": 40.5,
+    "p95": 88.8,
+    "max": 97.3
+   }
+  },
+  "rviz": {
+   "cpu_percent": {
+    "n": 382,
+    "mean": 4.754188481675392,
+    "min": 0.0,
+    "p50": 5.0,
+    "p95": 6.0,
+    "max": 9.0
+   },
+   "rss_mb": {
+    "n": 382,
+    "mean": 207.89109947643976,
+    "min": 194.5,
+    "p50": 209.2,
+    "p95": 211.5,
+    "max": 211.8
+   }
+  },
+  "tracer_v59": {
+   "cpu_percent": {
+    "n": 744,
+    "mean": 5.664650537634409,
+    "min": 0.0,
+    "p50": 0.0,
+    "p95": 14.0,
+    "max": 36.8
+   },
+   "rss_mb": {
+    "n": 744,
+    "mean": 51.41827956989247,
+    "min": 3.9,
+    "p50": 31.5,
+    "p95": 99.3,
+    "max": 99.6
+   }
+  }
+ },
+ "files": {
+  "/map": {
+   "cdr_bytes": 312056,
+   "grid": {
+    "width": 582,
+    "height": 536,
+    "resolution": 0.009999999776482582,
+    "cells": 311952,
+    "known_cells": 230744,
+    "occupied_cells": 22962
+   }
+  },
+  "/cbf_map_markers": {
+   "cdr_bytes": 728,
+   "markers": 1
+  },
+  "/cbf_contour_map": {
+   "cdr_bytes": 6496,
+   "string_bytes": 6487
+  }
+ }
+}
