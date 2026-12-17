@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline checks of the icc2027 tools on a synthetic run with known answers (no ROS).
 
-    python3 icc2027/tools/test_icc_tools.py          # prints PASS/FAIL per check
+    python3 tools/test_icc_tools.py          # prints PASS/FAIL per check
 
 The synthetic run: a 3 x 2 m room with one 0.2 x 0.2 m box; the robot starts at (1, 1)
 heading +90 deg in the truth frame; SLAM's map frame is shifted 2 cm from odom; V35-style

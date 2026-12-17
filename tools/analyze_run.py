@@ -2,9 +2,9 @@
 """Analyse one run folder: storage, bandwidth, compute, barrier and map accuracy of the
 tracer against the SLAM node that ran on the same data. No ROS needed.
 
-    python3 icc2027/tools/analyze_run.py RUN_DIR --config icc2027/config/analysis_e1.yaml
+    python3 tools/analyze_run.py RUN_DIR --config config/analysis_e1.yaml
 
-RUN_DIR holds what the run produced (see icc2027/README.md, "After each run"):
+RUN_DIR holds what the run produced (see README.md, "After each run"):
   monitor_*.jsonl.gz, summary_*.json          from bench_monitor.py (one per machine)
   last_*.pgm/.yaml/.json/.cdr                 last messages kept by the monitor
   cbf_map_FINAL_*.json                        V58's saved map (V35 saves none)

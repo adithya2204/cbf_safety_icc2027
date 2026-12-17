@@ -1,4 +1,5 @@
-# keep logs, maps and analysis; keep bags and videos out of git (too large)
+# keep logs, maps and analysis; keep bags and videos out of git (too large).
+# The run videos are in the Google Drive folder named in README.md, in the same folder layout.
 bag/
 *.db3
 *.mcap

@@ -2,8 +2,8 @@
 # Run V35 or V58 with fixed answers to its start-up prompts, log its console, and send zero
 # velocity when it exits (the TurtleBot3 base keeps executing the last /cmd_vel otherwise).
 #
-#   icc2027/scripts/run_tracer.sh ~/icc2027_nodes/v35_smart_tracer.py RUN_DIR
-#   icc2027/scripts/run_tracer.sh ~/icc2027_nodes/v58_smart_tracer.py RUN_DIR --sim
+#   scripts/run_tracer.sh ~/icc2027_nodes/v35_smart_tracer.py RUN_DIR
+#   scripts/run_tracer.sh ~/icc2027_nodes/v58_smart_tracer.py RUN_DIR --sim
 # Options (paper values are the defaults; V58 also asks the orbit):
 #   --safe 0.20 --gamma 1.0 --front 0.15 --standoff 0.20 --orbit 300 --frontier y
 #   --sim        use_sim_time:=true (Gazebo)        --no-stop   skip the zero-velocity stop

@@ -8,7 +8,7 @@ collision in the plane (x, y, yaw); roll and pitch are ignored.
     SDF=$(ros2 pkg prefix turtlebot3_gazebo)/share/turtlebot3_gazebo/models
     SDF=$SDF/turtlebot3_world/model.sdf
     python3 gazebo_truth.py $SDF --start 0 0 0 --kinds circle \
-        -o icc2027/config/truth_tb3_world.yaml
+        -o config/truth_tb3_world.yaml
 
 --start is the pose of the odometry origin in the world frame (x, y in m, yaw in deg): the
 frame the tracer's map is written in. In TurtleBot3's Gazebo setup /odom is reported in world

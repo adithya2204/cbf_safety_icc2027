@@ -1,5 +1,6 @@
 # Which code produced which result in the ICC 2027 paper (paper ID ICC27_0189).
-# get_tracer.sh extracts exactly these files from git history; nothing is edited.
+# Commits are in the cbf_safety repository (github.com/adithya2204/cbf_safety).
+# scripts/get_tracer.sh extracts exactly these files from its git history; nothing is edited.
 V35:
   result: "hardware, Sec. VIII-C and Fig. 3 (reactive tracing, raw boundary points; 1160 points, ~20 KB)"
   commit: 460edeefba1afcdba5b0ba3920fdce84dba563f0   # branch archive/early-cbf-nodes, 13 Apr 2026
@@ -14,7 +15,8 @@ V58:
   map_output: "~/cbf_map_FINAL_<unix time>.json on STABLE_COMPLETE, also published once on /cbf_contour_map"
 V59:
   result: "after the paper: V58 + two outline fixes (FIX_GAP_WRAP, FIX_SMOOTH_ZEROS) + RDP tolerance 0.10 m (ROS parameter rdp_epsilon; V58 0.15)"
-  commit: "origin/main (cbf_safety/lidar_cbf_smart_tracer.py after the V59 merge)"
+  commit: 140ec06968d09ab5bd32128ca5b70f46fa4f97b4   # main, 15 Dec 2026 (last V59 change: markers locked at MISSION COMPLETE)
+  file: cbf_safety/lidar_cbf_smart_tracer.py           # sha256 3781025e07ac16e2, as recorded in results/e2/v59_r*/tracer_answers.yaml
   why: "E2 runs 1-2 (14 Dec 2026): the outline had an inward notch at 0 deg from the sweep centre,
         about 1 m off the wall. A gap crossing 0 deg was never filled and the smoothing counted
         empty bins as radius 0. Replayed on both runs' saved points: worst vertex off the wall

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Create a run folder with a run.yaml to fill in.
-#   icc2027/scripts/new_run.sh e1 run01 [V35] [Cartographer]
+#   scripts/new_run.sh e1 run01 [V35] [Cartographer]
 set -euo pipefail
 EXP=${1:?usage: new_run.sh EXPERIMENT RUN_ID [TRACER] [SLAM]}
 ID=${2:?usage: new_run.sh EXPERIMENT RUN_ID [TRACER] [SLAM]}

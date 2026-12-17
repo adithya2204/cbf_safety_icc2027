@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Combine analysed runs into one table: median [min - max] (n runs) per metric.
 
-    python3 icc2027/tools/summarize_runs.py icc2027/results/e1/run* -o icc2027/results/e1
+    python3 tools/summarize_runs.py results/e1/run* -o results/e1
 
 Reads RUN/analysis/results.json (from analyze_run.py) and writes OUT/summary_table.md,
 summary_table.csv and summary_table.tex (a booktabs tabular for the slides). All runs are

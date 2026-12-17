@@ -2,7 +2,7 @@
 # Save SLAM's full internal state at the end of a run (what SLAM would have to keep or share
 # beyond the grid image). Run BEFORE stopping bench_monitor: finishing the trajectory makes
 # Cartographer publish its final optimised /map, which the monitor keeps.
-#   icc2027/scripts/save_slam_state.sh RUN_DIR [cartographer|slam_toolbox]
+#   scripts/save_slam_state.sh RUN_DIR [cartographer|slam_toolbox]
 set -euo pipefail
 RUN=$(realpath "${1:?usage: save_slam_state.sh RUN_DIR [cartographer|slam_toolbox]}")
 SLAM=${2:-cartographer}

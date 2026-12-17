@@ -1,10 +1,10 @@
 """SLAM next to the tracer, on the same /scan and /odom, plus an RViz view of both maps.
 
-    ros2 launch icc2027/launch/slam_compare.launch.py                    # Cartographer
-    ros2 launch icc2027/launch/slam_compare.launch.py slam:=slam_toolbox
-    ros2 launch icc2027/launch/slam_compare.launch.py use_sim_time:=true # Gazebo or bag replay
-    ros2 launch icc2027/launch/slam_compare.launch.py rviz:=false        # Pi replay
-    ros2 launch icc2027/launch/slam_compare.launch.py resolution:=0.01   # 0.01 m grid
+    ros2 launch launch/slam_compare.launch.py                    # Cartographer
+    ros2 launch launch/slam_compare.launch.py slam:=slam_toolbox
+    ros2 launch launch/slam_compare.launch.py use_sim_time:=true # Gazebo or bag replay
+    ros2 launch launch/slam_compare.launch.py rviz:=false        # Pi replay
+    ros2 launch launch/slam_compare.launch.py resolution:=0.01   # 0.01 m grid
 
 Cartographer is started through TurtleBot3's own launch file (turtlebot3_cartographer,
 its LDS configuration), so nothing in its mapping is tuned by us. `resolution` and

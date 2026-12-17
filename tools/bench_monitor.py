@@ -7,7 +7,7 @@ Run one monitor on each machine whose processes you want to measure (the Pi for 
 tracer, the laptop for SLAM), each with its own config file:
 
     source /opt/ros/humble/setup.bash
-    python3 icc2027/tools/bench_monitor.py --config icc2027/config/e1_laptop.yaml \
+    python3 tools/bench_monitor.py --config config/e1_laptop.yaml \
         --out results/e1/run01
 
 Ctrl+C (or SIGTERM) closes the log and writes, into --out:
@@ -27,7 +27,7 @@ Records (one JSON object per line; t = wall-clock seconds, rt = ROS time):
     bar   d = {point: [D, psi_deg]}  smallest distance per look-ahead point
     tw    topic, v, w                (Twist values, for intervention rates)
 
-Every setting is in the YAML config; see icc2027/config/*.yaml.
+Every setting is in the YAML config; see config/*.yaml.
 """
 
 import argparse
@@ -269,7 +269,7 @@ class BenchMonitor(Node):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('--config', required=True, help='monitor YAML (icc2027/config/*.yaml)')
+    ap.add_argument('--config', required=True, help='monitor YAML (config/*.yaml)')
     ap.add_argument('--out', required=True, help='run folder, e.g. results/e1/run01')
     ap.add_argument('--label', default=None, help='overrides "label" in the config')
     a, ros_args = ap.parse_known_args()
