@@ -14,7 +14,7 @@ bandwidth and compute are compared on one run instead of against a computed grid
 
 | Repository | What it holds | Where it goes |
 |---|---|---|
-| [`cbf_safety`](https://github.com/adithya2204/cbf_safety) | The ROS 2 package: CBF-QP safety filter, smart tracer, launch files | The robot (Raspberry Pi) and the PC, inside the colcon workspace |
+| `cbf_safety` (private, see below) | The ROS 2 package: CBF-QP safety filter, smart tracer, launch files | The robot (Raspberry Pi) and the PC, inside the colcon workspace |
 | `cbf_safety_icc2027` (this one) | Experiment scripts, monitor and analysis tools, configs, ground truth, results | The PC (and the Pi only when running E1), **outside** the colcon workspace |
 | Google Drive folder `ICC2027_Paper189` | Run videos (phone and screen recordings) and the talk | Drive only ([link](https://drive.google.com/drive/folders/1CF6gflfrHqmOf2QB-BIiIC5OzQ7g24sg); private, ask the owner for access) |
 
@@ -22,6 +22,14 @@ No robot code lives here. The exact tracer versions used for each result are ext
 the git history of `cbf_safety` by `scripts/get_tracer.sh` and run unchanged
 (`config/versions.yaml` lists the commits). Videos are not in git (GitHub refuses files over
 100 MB); the Drive folder mirrors `results/` (`results/<experiment>/<run>/`).
+
+### Code and data availability
+
+The results, logs, maps and analysis tools in this repository are public. The ROS 2 package
+`cbf_safety` that produced them is kept in a private repository, and the run videos are in a
+private Drive folder. To use or review the code, or to see the videos, contact
+Adithya Pothula (adithyapothula123@gmail.com). `config/versions.yaml` names the exact commit
+behind each result, so the code you receive can be matched to the results here.
 
 ---
 
@@ -130,6 +138,9 @@ the 0.01 m grid is the same map on a finer grid, larger but not more detailed. R
 ---
 
 ## Setup
+
+Re-running the experiments needs access to the private `cbf_safety` repository (see
+[Code and data availability](#code-and-data-availability)).
 
 **PC (laptop):**
 
